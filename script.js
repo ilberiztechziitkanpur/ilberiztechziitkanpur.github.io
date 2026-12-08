@@ -5,40 +5,7 @@
    with data.json as the HTTP fallback.
    ========================================================================== */
 
-/* --------------------------------------------------------------------------
-   0. Latest release spotlight (Rules 10 & 15)
-   Update ONLY this block when a new release is published. It drives the
-   single "New" link in the laptop sidebar and the "New" card on Home.
-   -------------------------------------------------------------------------- */
-const LATEST_RELEASE = {
-    subjectId: 'sub-10-math',
-    chapterId: 'chap-math-1',
-    title: 'Maths interactive PYQ DPPs: all 17 chapters',
-    note: 'MCQ, Short and Long problem DPPs for every Maths chapter, including the new chapters Ratio and Proportion and Loci and Constructions: every ICSE board, specimen and competency question, shown exactly as printed, with full worked solutions and official CISCE answers where published.',
-    items: [
-        { id: 'math-gst-dpp-mcq', label: 'Ch 1 GST', meta: '29 questions in 3 DPPs' },
-        { id: 'math-banking-dpp-mcq', label: 'Ch 2 Banking', meta: '32 questions in 3 DPPs' },
-        { id: 'math-shares-dpp-mcq', label: 'Ch 3 Shares & Dividends', meta: '24 questions in 3 DPPs' },
-        { id: 'math-inequations-dpp-mcq', label: 'Ch 4 Linear Inequations', meta: '29 questions in 3 DPPs' },
-        { id: 'math-quadratic-dpp-mcq', label: 'Ch 5 Quadratic Equations', meta: '58 questions in 3 DPPs' },
-        { id: 'math-ratio-dpp-mcq', label: 'Ch 6 Ratio & Proportion', meta: '37 questions in 3 DPPs' },
-        { id: 'math-factorisation-dpp-mcq', label: 'Ch 7 Factorisation', meta: '41 questions in 3 DPPs' },
-        { id: 'math-matrices-dpp-mcq', label: 'Ch 8 Matrices', meta: '43 questions in 3 DPPs' },
-        { id: 'math-apgp-dpp-mcq', label: 'Ch 9 AP & GP', meta: '49 questions in 3 DPPs' },
-        { id: 'math-coord-dpp-mcq', label: 'Ch 10 Coordinate Geometry', meta: '88 questions in 3 DPPs' },
-        { id: 'math-similarity-dpp-mcq', label: 'Ch 11 Similarity', meta: '50 questions in 3 DPPs' },
-        { id: 'math-loci-dpp-mcq', label: 'Ch 12 Loci & Constructions', meta: '32 questions in 3 DPPs' },
-        { id: 'math-circles-dpp-mcq', label: 'Ch 13 Circles', meta: '61 questions in 3 DPPs' },
-        { id: 'math-mensuration-dpp-mcq', label: 'Ch 14 Mensuration', meta: '55 questions in 3 DPPs' },
-        { id: 'math-trig-dpp-mcq', label: 'Ch 15 Trigonometry', meta: '59 questions in 3 DPPs' },
-        { id: 'math-statistics-dpp-mcq', label: 'Ch 16 Statistics', meta: '74 questions in 3 DPPs' },
-        { id: 'math-probability-dpp-mcq', label: 'Ch 17 Probability', meta: '35 questions in 3 DPPs' }
-    ],
-    more: { label: 'Maths chapters', href: '#/s/sub-10-math' },
-    nav: { label: 'Maths: all DPPs', href: '#/s/sub-10-math' }
-};
-
-const APP_VERSION = '17.3';
+const APP_VERSION = '18.0';
 const TELEGRAM_URL = 'https://t.me/ilberiztechziitkanpur';
 
 /* --------------------------------------------------------------------------
@@ -88,10 +55,10 @@ function formatMB(bytes) {
    2. Preferences (theme, accent, sound, haptics, reader)
    -------------------------------------------------------------------------- */
 const ACCENTS = [
+    { id: 'cobalt', name: 'Cobalt', c: '#3B7CF6' },
     { id: 'yellow', name: 'Yellow', c: '#FFD43B' },
-    { id: 'green', name: 'Green', c: '#5EE08A' },
+    { id: 'green', name: 'Green', c: '#34D399' },
     { id: 'pink', name: 'Pink', c: '#FF8CC6' },
-    { id: 'blue', name: 'Blue', c: '#6CCBFF' },
     { id: 'orange', name: 'Orange', c: '#FFA552' }
 ];
 
@@ -100,7 +67,7 @@ const asTheme = (v) => oneOf(v, ['dark', 'light', 'system']);
 const asVolume = (v, fallback) => { const n = parseInt(v, 10); return isFinite(n) ? clamp(n, 0, 100) : fallback; };
 const prefs = {
     theme: asTheme(lsGet('ilberiz_theme')),
-    accent: oneOf(lsGet('ilberiz_accent'), ACCENTS.map((a) => a.id)),
+    accent: oneOf(lsGet('ilberiz_accent2'), ACCENTS.map((a) => a.id)),
     sound: lsGet('ilberiz_audio') !== 'off',
     volume: asVolume(lsGet('ilberiz_volume'), 80),
     haptics: lsGet('ilberiz_haptics') !== 'off',
@@ -116,7 +83,7 @@ function applyTheme() {
     const root = document.documentElement;
     root.setAttribute('data-theme', light ? 'light' : 'dark');
     root.setAttribute('data-accent', prefs.accent);
-    $('#meta-theme-color').setAttribute('content', light ? '#F3F4F6' : '#0F1216');
+    $('#meta-theme-color').setAttribute('content', light ? '#F7F8FB' : '#090B11');
     labelIcon($('#btn-theme'), light ? 'dark_mode' : 'light_mode', light ? 'Switch to dark mode' : 'Switch to light mode');
 }
 function labelIcon(btn, icon, label) {
@@ -124,7 +91,7 @@ function labelIcon(btn, icon, label) {
     btn.setAttribute('aria-label', label);
 }
 function setThemePref(v) { prefs.theme = v; lsSet('ilberiz_theme', v); applyTheme(); }
-function setAccent(v) { prefs.accent = v; lsSet('ilberiz_accent', v); applyTheme(); }
+function setAccent(v) { prefs.accent = v; lsSet('ilberiz_accent2', v); applyTheme(); }
 function syncSoundButton() {
     labelIcon($('#btn-sound'), prefs.sound ? 'volume_up' : 'volume_off', prefs.sound ? 'Mute sounds' : 'Turn sounds on');
 }
@@ -629,10 +596,9 @@ function sectionHead(title, link) {
 }
 
 // "3 notes" / "2 DPPs" / "1/5 done" chips
-function countChips(c, { done = true } = {}) {
-    return (c.notes ? `<span class="chip"><span class="ms">description</span>${plural(c.notes, 'note')}</span>` : '')
-        + (c.dpps ? `<span class="chip accent"><span class="ms">quiz</span>${plural(c.dpps, 'DPP')}</span>` : '')
-        + (done && c.done ? `<span class="chip ok"><span class="ms">check</span>${c.done}/${c.total} done</span>` : '');
+function countChips(c, { done = true, lead = '' } = {}) {
+    const bits = [lead, c.notes ? plural(c.notes, 'note') : '', c.dpps ? plural(c.dpps, 'DPP') : '', done && c.done ? `${c.done} of ${c.total} done` : ''].filter(Boolean);
+    return bits.length ? `<span class="counts">${esc(bits.join(', '))}</span>` : '';
 }
 function emptyState(icon, title, text, actions, style = '') {
     return `<div class="empty-state"${style ? ` style="${style}"` : ''}><span class="ms">${icon}</span><h3>${title}</h3><p>${text}</p><div class="actions">${actions}</div></div>`;
@@ -642,19 +608,46 @@ function starButton(id) {
     return `<button type="button" class="icon-btn star${on ? ' on' : ''}" data-star="${id}" aria-pressed="${on}" aria-label="${on ? 'Remove from Library' : 'Save to Library'}"><span class="ms">${on ? 'bookmark' : 'bookmark_add'}</span></button>`;
 }
 
+
+// Practice numbers saved by the DPP pages (same site, so same localStorage)
+const DPP_STORES = { 'sub-10-math': ['mathdpp_'], 'sub-10-phy': ['phydpp_'], 'sub-10-chem': ['chemdpp_'], 'sub-10-bio': ['biodpp_'], 'sub-10-geo': ['geodpp_'], 'sub-10-his': ['nmdpp_', 'civdpp_'] };
+function practiceStats(subjectId) {
+    const ids = subjectId ? [subjectId] : Object.keys(DPP_STORES);
+    let got = 0, missed = 0, seen = 0;
+    ids.forEach((id) => (DPP_STORES[id] || []).forEach((p) => {
+        let prog = null;
+        try { prog = JSON.parse(localStorage.getItem(p + 'progress') || 'null'); } catch (e) { prog = null; }
+        if (!prog || typeof prog !== 'object') return;
+        Object.values(prog).forEach((q) => {
+            if (!q || typeof q !== 'object') return;
+            if (q.s === 'got') got++; else if (q.s === 'missed') missed++;
+            if (q.s || typeof q.a === 'number') seen++;
+        });
+    }));
+    return { got, missed, seen, pct: got + missed ? Math.round((got / (got + missed)) * 100) : 0 };
+}
+function chapterMap(subject) {
+    return `<span class="cmap" aria-hidden="true">${subject.chapters.map((ch) => {
+        const c = countItems(allItems(ch));
+        const lv = !c.total ? ' none' : !c.done ? '' : c.done >= c.total ? ' l3' : c.done * 2 >= c.total ? ' l2' : ' l1';
+        return `<i class="${lv.trim()}"></i>`;
+    }).join('')}</span>`;
+}
+
 function subjectTile(subject) {
     const c = countItems(subject.chapters.flatMap(allItems));
+    const ps = practiceStats(subject.id);
     const meta = c.total
-        ? [c.notes ? plural(c.notes, 'note') : '', c.dpps ? plural(c.dpps, 'DPP') : ''].filter(Boolean).join(' · ')
+        ? [plural(subject.chapters.length, 'chapter'), c.dpps ? plural(c.dpps, 'DPP') : ''].filter(Boolean).join(', ')
         : 'Notes coming soon';
+    const right = ps.seen ? `<span class="subj-pct" title="Questions answered correctly">${ps.pct}%</span>`
+        : c.done ? `<span class="subj-pct" title="Notes and DPPs finished">${c.pct}%</span>`
+        : (DPP_STORES[subject.id] ? '' : '<span class="subj-soon">Practice soon</span>');
     return `
         <a class="subj${c.total ? '' : ' soon'}" href="#/s/${subject.id}" data-subject="${subject.id}">
-            <span class="subj-emblem">${emblem(subject.id)}</span>
-            ${emblem(subject.id, 'subj-art')}
-            <h3>${esc(subject.name)}</h3>
-            <p class="desc">${esc(subject.description || '')}</p>
-            <span class="meta">${meta}</span>
-            ${c.done ? `<span class="bar" title="${c.pct}% done"><i style="--w:${c.pct}%"></i></span>` : ''}
+            <span class="subj-row"><span class="subj-emblem">${emblem(subject.id)}</span>${right}</span>
+            <span class="subj-name"><h3>${esc(subject.name)}</h3><span class="meta">${meta}${ps.seen ? `, ${ps.seen} questions done` : ''}</span></span>
+            ${chapterMap(subject)}
         </a>`;
 }
 
@@ -711,6 +704,22 @@ function recentEntries() {
 }
 
 /* ----- Home ----- */
+function resultStrip(subjectId) {
+    const ps = practiceStats(subjectId);
+    if (!ps.got && !ps.missed) return '';
+    const n = 48, got = Math.round((ps.got / (ps.got + ps.missed)) * Math.min(n, ps.got + ps.missed));
+    const bad = Math.min(n, ps.got + ps.missed) - got;
+    return `<span class="strip" title="${ps.got} right, ${ps.missed} wrong">${Array.from({ length: n }, (_, i) => `<i class="${i < got ? 'r' : i < got + bad ? 'w' : ''}"></i>`).join('')}</span><span class="meta">${ps.got} right, ${ps.missed} wrong in ${esc(subjectIdx.get(subjectId).name)}</span>`;
+}
+function heroStats() {
+    const ps = practiceStats();
+    const all = countItems(state.batch.subjects.flatMap((x) => x.chapters.flatMap(allItems)));
+    const cells = ps.seen
+        ? [[ps.seen.toLocaleString('en-IN'), 'questions done', 'a'], [ps.pct + '%', 'correct', ''], [ps.missed.toLocaleString('en-IN'), 'to retry', '']]
+        : [[all.dpps, 'practice sets', 'a'], [all.notes, 'class notes', ''], [state.batch.subjects.length, 'subjects', '']];
+    return `<div class="hero-stats">${cells.map(([v, l, c]) => `<div><b class="${c}">${v}</b><small>${l}</small></div>`).join('')}</div>`;
+}
+
 function pageHome() {
     const recents = recentEntries();
     const last = recents[0];
@@ -726,7 +735,7 @@ function pageHome() {
                     <span class="continue-label"><span class="ms">${isPdf ? 'auto_stories' : 'quiz'}</span>${isPdf ? 'Continue reading' : 'Continue practice'}</span>
                     <h3>${esc(last.item.title)}</h3>
                     <span class="meta">${esc(contextLine(last))}${paged ? ` · Page ${pos.page} of ${pos.pages}` : ` · Opened ${timeAgo(last.t)}`}</span>
-                    ${paged ? `<span class="bar"><i style="--w:${Math.round((pos.page / pos.pages) * 100)}%"></i></span>` : ''}
+                    ${paged ? `<span class="bar"><i style="--w:${Math.round((pos.page / pos.pages) * 100)}%"></i></span>` : resultStrip(last.subject.id)}
                     <span class="continue-foot"><span class="btn btn-primary btn-sm"><span class="ms">play_arrow</span>${isPdf ? 'Resume' : 'Open DPP'}</span></span>
                 </a>
                 ${more ? `<div class="continue-more">${more}</div>` : ''}
@@ -743,37 +752,19 @@ function pageHome() {
             </div>`;
     }
 
-    const rel = LATEST_RELEASE;
-    const relSub = subjectIdx.get(rel.subjectId);
-    const relChap = chapIdx.get(rel.chapterId);
-    const relCh = relChap ? chapterLabel(relChap.node.name).short : '';
-    const release = relSub ? `
-        <section class="panel release" data-subject="${relSub.id}" aria-label="New release">
-            ${emblem(relSub.id, 'release-art')}
-            <div class="release-top"><span class="chip new">New</span><span class="chip sub">${esc(relSub.name)}${relCh ? ' · ' + esc(relCh) : ''}</span></div>
-            <h3>${esc(rel.title)}</h3>
-            <p>${esc(rel.note)}</p>
-            <div class="release-list">
-                ${rel.items.filter((ri) => itemIdx.has(ri.id)).map((ri) => `
-                    <a class="release-item" href="#/read/${ri.id}">
-                        <span class="ico"><span class="ms">quiz</span></span>
-                        <span><strong>${esc(ri.label)}</strong><small>${esc(ri.meta)}</small></span>
-                        <span class="ms go">chevron_right</span>
-                    </a>`).join('')}
-            </div>
-            ${rel.more ? `<a class="btn btn-ghost btn-sm" style="align-self:flex-start;margin-left:-8px;color:var(--accent-text)" href="${rel.more.href}">${esc(rel.more.label)}<span class="ms">chevron_right</span></a>` : ''}
-        </section>` : '';
-
     const saved = lib.data.saved.map((id) => itemIdx.get(id)).filter(Boolean).slice(0, 4);
     const subjects = state.batch.subjects;
     const sub = recents.length
-        ? 'Pick up where you stopped, or open a subject.'
-        : 'ICSE Class 10 class notes and PYQ practice for every subject.';
+        ? 'Board papers and specimens sorted by chapter. Pick up where you stopped, or open a subject.'
+        : 'Board papers and specimens from the last ten years, sorted by chapter, with answers the way examiners mark them.';
 
     const el = h(`
         <div class="page${state.first ? ' reveal' : ''}">
-            <div class="greet"><h1>${greeting()}</h1><p>${sub}</p></div>
-            <div class="home-top">${topLeft}${release}</div>
+            <div class="hero">
+                <div class="hero-text"><p class="hello">${greeting()}</p><h1>Every past ICSE question, in one place.</h1><p>${sub}</p></div>
+                ${heroStats()}
+            </div>
+            <div class="home-top">${topLeft}</div>
             <div data-install-slot></div>
             <section class="section">
                 ${sectionHead('Subjects', { href: '#/subjects', label: 'See all' })}
@@ -794,7 +785,6 @@ function pageHome() {
 let subjectFilter = 'all';
 function pageSubjects() {
     const subjects = state.batch.subjects;
-    const inFilter = (f) => subjects.filter((s) => !f.subjects || f.subjects.includes(s.id));
     const totals = countItems(subjects.flatMap((s) => s.chapters.flatMap(allItems)));
     const el = h(`
         <div class="page">
@@ -802,18 +792,8 @@ function pageSubjects() {
                 <h1>Subjects</h1>
                 <p>${plural(totals.notes, 'class note')} and ${plural(totals.dpps, 'interactive DPP')} across ${subjects.length} ICSE Class 10 subjects (2025–27 syllabus).</p>
             </div>
-            <div class="filters" role="group" aria-label="Filter subjects">
-                ${SUBJECT_FILTERS.map((f) => `<button type="button" class="filter" data-filter="${f.id}" aria-pressed="${subjectFilter === f.id}">${esc(f.label)} <span class="n">${inFilter(f).length}</span></button>`).join('')}
-            </div>
-            <div class="subj-grid" data-grid></div>
+            <div class="subj-grid">${subjects.map(subjectTile).join('')}</div>
         </div>`);
-    const paintGrid = () => { $('[data-grid]', el).innerHTML = inFilter(SUBJECT_FILTERS.find((f) => f.id === subjectFilter)).map(subjectTile).join(''); };
-    paintGrid();
-    onEach(el, '[data-filter]', (b) => {
-        subjectFilter = b.dataset.filter;
-        pressOnly(el, '[data-filter]', b);
-        paintGrid();
-    });
     return { el, topTitle: 'Subjects', docTitle: 'Subjects', crumbs: [{ label: 'Subjects' }] };
 }
 
@@ -825,7 +805,7 @@ function chapterRow(subject, node, parent) {
     const c = countItems(allItems(node));
     const lbl = chapterLabel(node.name, parent && parent.name);
     const subs = node.subchapters || [];
-    const tags = (subs.length ? `<span class="chip">${plural(subs.length, ...topicWords(node))}</span>` : '') + countChips(c);
+    const tags = countChips(c, { lead: subs.length ? plural(subs.length, ...topicWords(node)) : '' });
     const numInner = lbl.num ? esc(lbl.num) : `<span class="ms">${esc(node.icon || 'auto_stories')}</span>`;
     return `
         <a class="chap${c.total ? '' : ' empty'}" href="${nodeHref(subject, node, parent)}" data-subject="${subject.id}" data-has-notes="${c.notes > 0}" data-has-dpps="${c.dpps > 0}">
@@ -833,7 +813,7 @@ function chapterRow(subject, node, parent) {
             <div>
                 <h3>${esc(lbl.title)}</h3>
                 ${node.description ? `<p class="desc">${esc(node.description)}</p>` : ''}
-                <div class="tags">${tags || '<span class="chip">Notes coming soon</span>'}</div>
+                <div class="tags">${tags || '<span class="counts">Notes coming soon</span>'}</div>
             </div>
             <span class="ms go">chevron_right</span>
         </a>`;
@@ -844,11 +824,6 @@ function pageSubject(subjectId) {
     if (!subject) return notFound();
     const c = countItems(subject.chapters.flatMap(allItems));
     const isUnits = subject.chapters.some((ch) => /^Unit\s/i.test(ch.name));
-    const f = chapterFilters[subjectId] || 'all';
-    const perChapter = subject.chapters.map((ch) => countItems(allItems(ch)));
-    const notesN = perChapter.filter((x) => x.notes).length;
-    const dppN = perChapter.filter((x) => x.dpps).length;
-    const filter = (id, label, n) => (n ? `<button type="button" class="filter" data-cf="${id}" aria-pressed="${f === id}">${label} <span class="n">${n}</span></button>` : '');
     const el = h(`
         <div class="page" data-subject="${subject.id}">
             <header class="subj-head" data-subject="${subject.id}">
@@ -856,24 +831,13 @@ function pageSubject(subjectId) {
                 ${emblem(subject.id, 'subj-art')}
                 <div><h1>${esc(subject.name)}</h1><p>${esc(subject.description || '')}</p></div>
                 <div class="subj-stats">
-                    <span class="chip">${plural(subject.chapters.length, isUnits ? 'unit' : 'chapter')}</span>
-                    ${countChips(c, { done: false })}
+                    ${countChips(c, { done: false, lead: plural(subject.chapters.length, isUnits ? 'unit' : 'chapter') })}
                 </div>
                 ${c.total ? `<div class="subj-progress"><span class="bar"><i style="--w:${c.pct}%"></i></span><span>${c.done} of ${c.total} done</span></div>` : ''}
             </header>
-            ${(notesN && notesN < subject.chapters.length) || dppN ? `
-            <div class="filters" role="group" aria-label="Filter chapters">
-                ${filter('all', 'All', subject.chapters.length)}${filter('notes', 'With notes', notesN)}${filter('dpps', 'With DPPs', dppN)}
-            </div>` : '<div style="height:16px"></div>'}
+            <div style="height:16px"></div>
             <div class="chap-list">${subject.chapters.map((ch) => chapterRow(subject, ch)).join('')}</div>
         </div>`);
-    const applyFilter = (val) => {
-        chapterFilters[subjectId] = val;
-        $$('.chap', el).forEach((row) => { row.hidden = val !== 'all' && row.dataset[val === 'notes' ? 'hasNotes' : 'hasDpps'] !== 'true'; });
-        pressOnly(el, '[data-cf]', $(`[data-cf="${val}"]`, el));
-    };
-    applyFilter(f);
-    onEach(el, '[data-cf]', (b) => applyFilter(b.dataset.cf));
     return { el, topTitle: subject.name, docTitle: subject.name, backHref: '#/subjects', crumbs: [{ label: 'Subjects', href: '#/subjects' }, { label: subject.name }] };
 }
 
@@ -958,9 +922,8 @@ function renderSidebar() {
         <a class="side-link" href="#/" data-nav="home"><span class="ms">home</span><span>Home</span></a>
         <a class="side-link" href="#/subjects" data-nav="subjects"><span class="ms">grid_view</span><span>All subjects</span></a>
         <a class="side-link" href="#/library" data-nav="library"><span class="ms">bookmarks</span><span>Library</span><span class="count" data-lib-count>${lib.data.saved.length || ''}</span></a>
-        <a class="side-link side-new" href="${LATEST_RELEASE.nav.href}"><span class="ms">auto_awesome</span><span>${esc(LATEST_RELEASE.nav.label)}</span><span class="chip new">New</span></a>
         <div class="side-label">Subjects</div>
-        ${state.batch.subjects.map((s) => `<a class="side-link" href="#/s/${s.id}" data-nav="s:${s.id}" data-subject="${s.id}"><span class="side-dot"></span><span>${esc(s.name)}</span><span class="count">${s.chapters.flatMap(allItems).length || ''}</span></a>`).join('')}
+        ${state.batch.subjects.map((s) => `<a class="side-link" href="#/s/${s.id}" data-nav="s:${s.id}" data-subject="${s.id}"><span class="side-ico">${emblem(s.id)}</span><span>${esc(s.name)}</span><span class="count">${s.chapters.flatMap(allItems).length || ''}</span></a>`).join('')}
     `;
 }
 

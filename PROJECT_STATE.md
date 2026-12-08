@@ -2222,3 +2222,9 @@ When the user provides a new `gemini-code-*.html` file or notes PDF in any futur
     - **Sound**: Web Audio synth with soft tap / open / back / save / success / error / page sounds through a gentle low-pass + short room echo; haptics via `navigator.vibrate` (toggle in Settings).
     - **Verification**: Tested in the browser pane at 360px, 375px, 768px and 1440px, dark and light: no horizontal overflow on 10 routes, phone reader (33-page note renders, bars hide, resume at page 15 from offline cache), laptop viewer (note stepper, Mark done + Undo toast, `]` key), search (Ctrl K, grouped results with highlights, Back closes it), settings sheet.
     - **v14.1 (same day)**: Lock-screen card overflowed on phones narrower than ~367px (grid track sized to content); fixed with `grid-template-columns: minmax(0, 1fr)` on `.lock`. Verified at 320px: lock screen and 5 app routes have no horizontal overflow. Version bumped in index.html + sw.js + APP_VERSION.
+
+## AI. v18.0 "Console" redesign (8 Dec 2026)
+- User picked Mockup B (mockups/b.html, not committed). Whole site: tokens in style.css top + "v18 Console layer" and "v18.1 simple home" blocks at the end; fonts Inter Tight + Inter; default accent cobalt (#3B7CF6 dark / #2563EB light), stored under new key `ilberiz_accent2`; old "blue" accent dropped.
+- Home is deliberately simple (user: "it should not look very complex"): hero headline + 3 real numbers (from DPP localStorage `<prefix>progress`, see DPP_STORES/practiceStats in script.js), one Continue tile (result strip for DPPs), subject tiles with one square per chapter.
+- REMOVED at user request: LATEST_RELEASE block, Home "New" release card, sidebar NEW link, subject/chapter filter tabs (All / With notes / With DPPs), boxed count chips (now plain text). Do not bring them back.
+- DPP engine master retokened (cobalt, Inter Tight), synced to all 7 copies, smoke 0 errors.

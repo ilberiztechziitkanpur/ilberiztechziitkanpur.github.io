@@ -4,7 +4,7 @@
  * - PDF.js engine, icons and Google Fonts: cache-first / stale-while-revalidate.
  * Bump VERSION together with the ?v= numbers in index.html.
  */
-const VERSION = '17.3';
+const VERSION = '18.0';
 const SHELL = 'ilb-shell-' + VERSION;
 const NOTES = 'ilb-notes-v1';
 const PAGES = 'ilb-pages-v1';
@@ -60,7 +60,7 @@ async function networkFirst(request, cacheName, isNavigation) {
     if (cached) return cached;
     if (isNavigation) {
       return new Response(
-        '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><body style="font:16px system-ui;background:#0F1216;color:#ECEFF3;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px"><div><h2>You are offline</h2><p>This page has not been saved on this device yet. Connect to the internet once and it will work offline next time.</p><p><a style="color:#FFD43B" href="./">Back to home</a></p></div>',
+        '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><body style="font:16px system-ui;background:#090B11;color:#ECEFF3;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px"><div><h2>You are offline</h2><p>This page has not been saved on this device yet. Connect to the internet once and it will work offline next time.</p><p><a style="color:#8AB4FF" href="./">Back to home</a></p></div>',
         { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }
       );
     }
