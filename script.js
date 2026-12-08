@@ -38,7 +38,7 @@ const LATEST_RELEASE = {
     nav: { label: 'Maths: all DPPs', href: '#/s/sub-10-math' }
 };
 
-const APP_VERSION = '17.1';
+const APP_VERSION = '17.2';
 const TELEGRAM_URL = 'https://t.me/ilberiztechziitkanpur';
 
 /* --------------------------------------------------------------------------
@@ -147,23 +147,24 @@ function useBuiltInReader() {
 }
 
 /* --------------------------------------------------------------------------
-   3. Sound (recorded "soft glass & thock" samples in sounds/, synth fallback) + haptics
+   3. Sound (ElevenLabs "soft glass + wood" samples in sounds/g-*.mp3, synth fallback) + haptics
    Volume 0-100 lives in ilberiz_volume; the DPP engines read the same prefs.
    -------------------------------------------------------------------------- */
-const SOUND_FILES = {
-    tap: 'tap.wav', open: 'open.wav', on: 'on.wav', off: 'off.wav',
-    chime: 'chime.wav', page: 'page.wav', save: 'save.mp3', success: 'success.mp3'
-};
+// ElevenLabs "soft glass + wood" set (Dec 2026): one cleaned sample per event, sounds/g-<event>.mp3
+const SOUND_EVENTS = ['tap', 'open', 'back', 'on', 'off', 'save', 'page', 'correct', 'wrong', 'success', 'error'];
+const SOUND_FILES = Object.fromEntries(SOUND_EVENTS.map((k) => [k, 'g-' + k + '.mp3']));
 // event -> layers: [sample, gain, playbackRate, delay s]
 const SOUND_MAP = {
-    tap: [['tap', 0.38, 1]],
-    open: [['open', 0.6, 1]],
-    back: [['tap', 0.36, 0.84]],
-    on: [['on', 0.5, 1]],
-    off: [['off', 0.42, 1]],
-    save: [['save', 0.45, 1]],
-    success: [['success', 0.8, 1], ['save', 0.16, 1, 0.07]],
-    error: [['chime', 0.45, 0.75], ['chime', 0.4, 0.63, 0.12]],
+    tap: [['tap', 0.5, 1]],
+    open: [['open', 0.55, 1]],
+    back: [['back', 0.5, 1]],
+    on: [['on', 0.55, 1]],
+    off: [['off', 0.5, 1]],
+    save: [['save', 0.5, 1]],
+    correct: [['correct', 0.7, 1]],
+    wrong: [['wrong', 0.6, 1]],
+    success: [['success', 0.75, 1]],
+    error: [['error', 0.55, 1]],
     page: [['page', 0.55, 1]]
 };
 // fallback while samples load (first tap) or when files can't be fetched (file://): [frequency, options]
@@ -176,6 +177,8 @@ const SYNTH = {
     save: [[1046.5, { dur: 0.09, gain: 0.032 }], [1396.9, { t: 0.06, dur: 0.16, gain: 0.028 }]],
     success: [523.25, 659.25, 783.99, 1046.5].map((f, i) => [f, { t: i * 0.075, dur: 0.38, gain: 0.04 }]),
     error: [[330, { dur: 0.14, gain: 0.05, type: 'triangle' }], [247, { t: 0.12, dur: 0.22, gain: 0.05, type: 'triangle' }]],
+    wrong: [[330, { dur: 0.14, gain: 0.05, type: 'triangle' }], [247, { t: 0.12, dur: 0.22, gain: 0.05, type: 'triangle' }]],
+    correct: [[784, { dur: 0.1, gain: 0.04, type: 'triangle' }], [1175, { t: 0.06, dur: 0.18, gain: 0.035, type: 'triangle' }]],
     page: [[520, { dur: 0.08, gain: 0.025, type: 'triangle', slide: 900 }]]
 };
 const volumeGain = (v) => 1.4 * Math.pow(clamp(v, 0, 100) / 100, 1.6);

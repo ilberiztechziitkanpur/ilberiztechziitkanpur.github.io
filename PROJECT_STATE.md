@@ -983,6 +983,10 @@ All subjects across the platform now feature 100% genuine ICSE Class 10 syllabus
 - **Verified official-key errors (shown with correct answer + official text + note):** B2020 Q5(a) 500 vs 5000 shares; B2018 Q10(a) factor misprint; B2019 Q10(b) 47.32 not rounded to 47 m; B2019 Q5(a) odd numbers list omits 9 (13/25); CFPQ Q110 ₹48.78 vs ₹48.74. Claude split one variation (mensuration-mcq-18: Statement 1/2 vs A–R).
 - **Not yet done:** model drawings for 13 loci constructions without official answer figures (steps given in words); batch completeness audit.
 
+### AG. Year switch (Last 5 / Last 10 years) + new sound set — v17.2 (8 Dec 2026)
+- **Year switch (master engine, synced to all copies):** pill `#yrSw` in the DPP top bar (own full-width line at ≤980px). Default = Last 5 yrs: board 2022–2026 (incl. 2022 Sem 1/2 and supplementary 2022+), specimens 2023–2027, CFPQ always counted (`WIN_FROM` in the engine). In 5-year mode, questions whose only appearances are older are hidden and every count, heat strip and probability is recomputed; a variation with only older appearances is dropped; a main question whose own wording is older but has recent variations stays with the note "asked before 2022". Choice stored in localStorage `ilberiz_years` ('5'/'10'), shared by all subjects and tabs; switch blocked during a test.
+- **Sounds:** ElevenLabs Sound Effects v3, "soft glass + wood" style, one sample per event in sounds/g-<event>.mp3 (tap, open, back, on, off, save, page, correct, wrong, success, error), trimmed, faded and peak-normalized (UI ticks −4…−6 dBFS, feedback −1…−2 dBFS). Old wav/mp3 samples deleted. Used by script.js (SOUND_FILES/SOUND_MAP) and the engine SFX; synth fallback kept. Source takes + raw files: papers/_handoff/sound-review/ (gitignored).
+
 ## 5. Protocol for Future Chats (Step-by-Step Onboarding Guide)
 
 When the user provides a new `gemini-code-*.html` file or notes PDF in any future chat:

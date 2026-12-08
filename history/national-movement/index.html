@@ -269,6 +269,35 @@
     .ch-item[aria-checked="true"] .ci-ok { visibility: visible; }
     .tb-sp { flex: 1 1 0; min-width: 0; }
     .tb-icons { display: flex; gap: 4px; flex-shrink: 0; }
+    /* year window switch: Last 5 yrs | Last 10 yrs (shared site-wide via ilberiz_years) */
+    .yr-sw {
+      position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; flex-shrink: 0;
+      min-height: 40px; padding: 3px; border-radius: 999px;
+      background: var(--bg-2); border: 1px solid var(--line-2);
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, .18);
+    }
+    .yr-sw::before {
+      content: ''; position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 999px;
+      background: linear-gradient(135deg, var(--acc), var(--acc-2));
+      box-shadow: 0 6px 16px -6px rgba(245, 158, 11, .6);
+      transition: transform .28s cubic-bezier(.3, 1.4, .5, 1);
+    }
+    .yr-sw[data-win="10"]::before { transform: translateX(100%); }
+    .yr-sw button {
+      position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent;
+      color: var(--tx-2); font-size: 13px; font-weight: 700; white-space: nowrap; transition: color .2s;
+    }
+    .yr-sw button .msi { font-size: 17px; }
+    .yr-sw button[aria-pressed="true"] { color: var(--acc-ink); }
+    .yr-sw button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+    .in-test .yr-sw { display: none; }
+    @media (prefers-reduced-motion: reduce) { .yr-sw::before { transition: none; } }
+    @media (max-width: 980px) {
+      .tb-1 { flex-wrap: wrap; row-gap: 6px; padding-top: 9px; padding-bottom: 6px; }
+      .yr-sw { order: 9; width: 100%; min-height: 42px; }
+      .yr-sw button { min-height: 36px; font-size: 13.5px; }
+    }
     /* inside the Ilberiz Techz app the site's own bar already has Back + the title */
     .embedded .home-nav-btn, .embedded .brand { display: none; }
 
@@ -947,6 +976,10 @@
         <div class="ch-menu" id="chMenu" role="menu" aria-label="Chapters" hidden></div>
       </div>
       <span class="tb-sp"></span>
+      <div class="yr-sw" id="yrSw" role="group" aria-label="Which years of papers to show" data-win="5">
+        <button type="button" data-win-btn="5" aria-pressed="true" title="Board 2022–2026, specimens 2023–2027 and CFPQ"><span class="msi" aria-hidden="true">bolt</span>Last 5 yrs</button>
+        <button type="button" data-win-btn="10" aria-pressed="false" title="All papers: board 2016–2026, specimens 2017–2027 and CFPQ"><span class="msi" aria-hidden="true">history</span>Last 10 yrs</button>
+      </div>
       <div class="tb-icons">
         <button type="button" class="icon-btn hide-sm" id="btnBlueprintTop" data-fb="Blueprint" aria-label="Exam blueprint" title="Exam blueprint"><span class="msi" aria-hidden="true">table_chart</span></button>
         <button type="button" class="icon-btn hide-sm" id="btnSourcesTop" data-fb="Sources" aria-label="Sources and method" title="Sources & method"><span class="msi" aria-hidden="true">fact_check</span></button>
@@ -1262,14 +1295,28 @@
      ------------------------------------------------------------------ */
   var CH = {}, CH_ORDER = [], QMAP = new Map();
 
+  /* Year window (user, 8 Dec 2026): 5 = board 2022 (Sem 1/2) to 2026, specimens 2023+, every CFPQ; 10 = everything.
+     Shared by every subject through localStorage 'ilberiz_years'; default 5. */
+  var WIN_FROM = { board: 2022, sem: 2022, sup: 2022, spec: 2023 };
+  function readWin() { var v = null; try { v = window.localStorage.getItem('ilberiz_years'); } catch (e) {} return v === '10' ? 10 : 5; }
+  var WIN = readWin();
+  function inWin(src) {
+    if (WIN === 10 || !src) return true;
+    var tm = TYPE_META[src.type], y = num(src.year, 0), from = tm ? WIN_FROM[tm.group] : null;
+    return !from || !y || y >= from;
+  }
+  function dropQ(it) { withVars(it).forEach(function (x) { QMAP.delete(x.id); }); }
+
   function buildIndex() {
+    CH = {}; CH_ORDER = []; QMAP.clear();
     Object.keys(DATA).forEach(function (code) {
       var d = DATA[code];
       if (!d || !d.meta || !Array.isArray(d.questions)) return;
       var meta = d.meta;
-      var sources = arr(d.sources).filter(function (s) { return s && s.id; });
+      var allSources = arr(d.sources).filter(function (s) { return s && s.id; });
+      var sources = allSources.filter(inWin);
       var srcById = {};
-      sources.forEach(function (s) { srcById[s.id] = s; });
+      allSources.forEach(function (s) { srcById[s.id] = s; });
       var notes = arr(meta.notes).filter(function (n) { return n && n.file; });
       var topicById = {}, topics = [];
       arr(meta.topics).forEach(function (t) {
@@ -1280,7 +1327,8 @@
       var c = {
         code: code, meta: meta, title: str(meta.title) || code, shortTitle: str(meta.shortTitle) || str(meta.title) || code,
         chapterNo: num(meta.chapterNo, null), sources: sources, srcById: srcById, notes: notes,
-        topics: topics, topicById: topicById, bySec: SECS.reduce(function (o, k) { o[k] = []; return o; }, {}), all: []
+        topics: topics, topicById: topicById, bySec: SECS.reduce(function (o, k) { o[k] = []; return o; }, {}), all: [],
+        hiddenOld: 0, totalAll: 0
       };
       /* board-year denominators and the year strip range */
       var den = new Set(), stripYears = [], hasYear = {};
@@ -1303,6 +1351,15 @@
         if (QMAP.has(String(raw.id))) { warn('duplicate question id ' + raw.id); return; }
         if (SECS.indexOf(raw.sec) < 0) { warn('unknown sec "' + raw.sec + '" on ' + raw.id); return; }
         var it = normItem(raw, c, raw.sec, null, i);
+        c.totalAll++;
+        if (WIN !== 10) {
+          /* a variation asked only before the window goes; a question with nothing left in the window is hidden */
+          it.variations = it.variations.filter(function (v) {
+            if (v.seen.length || !v.hadSeen) return true;
+            QMAP.delete(v.id); return false;
+          });
+          if (it.hadSeen && !allSeen(it).length) { dropQ(it); c.hiddenOld++; return; }
+        }
         c.bySec[raw.sec].push(it); c.all.push(it);
       });
     });
@@ -1352,7 +1409,9 @@
       optionImgs: arr(raw.optionImgs).map(safeImg),
       q: str(raw.q),
       options: hasOpts ? opts : null, correct: correct, objective: hasOpts && correct !== null,
-      seen: arr(raw.seen).filter(function (s) { return s && s.src; }).map(function (s) {
+      ownHad: arr(raw.seen).some(function (s) { return s && s.src; }),
+      hadSeen: arr(raw.seen).some(function (s) { return s && s.src; }) || arr(raw.variations).some(function (v) { return v && arr(v.seen).length; }),
+      seen: arr(raw.seen).filter(function (s) { return s && s.src && inWin(c.srcById[s.src]); }).map(function (s) {
         return { src: str(s.src), ref: str(s.ref), marks: num(s.marks, null), note: str(s.note), source: c.srcById[s.src] || null };
       }),
       answer: { points: texts(ans.points), why: str(ans.why), official: off, tip: str(ans.tip), words: str(ans.words), img: ansImgs(ans.img), imgNote: str(ans.imgNote) },
@@ -1498,13 +1557,13 @@
   }
   /* Sounds: same recorded set and prefs as the main site */
   var SFX = (function () {
-    var FILES = { tap: 'tap.wav', open: 'open.wav', on: 'on.wav', off: 'off.wav', chime: 'chime.wav', page: 'page.wav', save: 'save.mp3', success: 'success.mp3' };
+    /* ElevenLabs "soft glass + wood" set (Dec 2026): one cleaned sample per event, file g-<event>.mp3 */
+    var EVENTS = ['tap', 'open', 'back', 'on', 'off', 'save', 'page', 'correct', 'wrong', 'success', 'error'];
+    var FILES = {}; EVENTS.forEach(function (k) { FILES[k] = 'g-' + k + '.mp3'; });
     var MAP = {
-      tap: [['tap', 0.38, 1]], open: [['open', 0.6, 1]], on: [['on', 0.5, 1]], off: [['off', 0.42, 1]],
-      save: [['save', 0.45, 1]], page: [['page', 0.55, 1]],
-      correct: [['chime', 0.55, 1], ['save', 0.22, 1, 0.05]],
-      wrong: [['chime', 0.42, 0.75], ['chime', 0.36, 0.63, 0.11]],
-      success: [['success', 0.8, 1], ['save', 0.16, 1, 0.07]]
+      tap: [['tap', 0.5, 1]], open: [['open', 0.55, 1]], back: [['back', 0.5, 1]], on: [['on', 0.55, 1]], off: [['off', 0.5, 1]],
+      save: [['save', 0.5, 1]], page: [['page', 0.55, 1]], correct: [['correct', 0.7, 1]], wrong: [['wrong', 0.6, 1]],
+      success: [['success', 0.75, 1]], error: [['error', 0.55, 1]]
     };
     var base = UI.soundBase || '../../sounds/';
     var ctx = null, out = null, buf = {}, lastTap = 0, lastEvent = 0;
@@ -1535,7 +1594,7 @@
       });
     }
     function synth(name) {
-      var f = { tap: [720, 430], open: [587, 880], on: [660, 990], off: [740, 494], save: [1047, 1397], page: [520, 900], correct: [784, 1175], wrong: [330, 247], success: [523, 1047] }[name];
+      var f = { tap: [720, 430], open: [587, 880], back: [784, 523], on: [660, 990], off: [740, 494], save: [1047, 1397], page: [520, 900], correct: [784, 1175], wrong: [330, 247], success: [523, 1047], error: [330, 247] }[name];
       [0, 1].forEach(function (i) {
         var t = ctx.currentTime + i * 0.06, o = ctx.createOscillator(), g = ctx.createGain();
         o.type = 'triangle'; o.frequency.setValueAtTime(f[i], t);
@@ -1610,7 +1669,9 @@
     return '<span class="src src-' + g + '" title="' + esc(title) + '">' + esc(label) + (s.note ? '<span class="nt" aria-hidden="true"></span>' : '') + '</span>';
   }
   function srcRowHTML(it) {
-    if (!it.seen.length) return '<div class="srcs"><span class="src-none">No board, specimen or CFPQ appearance recorded</span></div>';
+    if (!it.seen.length) return '<div class="srcs"><span class="src-none">' + (it.ownHad && WIN !== 10
+      ? 'This exact wording was asked before 2022 (switch to Last 10 yrs to see it); the versions below are from the last 5 years'
+      : 'No board, specimen or CFPQ appearance recorded') + '</span></div>';
     var notes = it.seen.filter(function (s) { return s.note; });
     return '<div class="srcs" aria-label="Where this appeared">' + it.seen.map(function (s) { return chipSrc(s, it.marks); }).join('') + '</div>' +
       (notes.length ? '<p class="src-notes">' + notes.map(function (s) { return '<span>' + esc(s.source ? srcShort(s.source) : s.src) + ': ' + esc(strip(s.note)) + '</span>'; }).join('') + '</p>' : '');
@@ -2179,6 +2240,27 @@
     renderEmpty();
     syncURL();
     document.title = CH[ch].shortTitle + ' · ' + SEC_META[sec].full + ' — ' + UI_TITLE;
+  }
+  function paintWin() {
+    $('#yrSw').setAttribute('data-win', String(WIN));
+    $$('[data-win-btn]').forEach(function (b) { press(b, attr(b, 'data-win-btn') === String(WIN)); });
+  }
+  function setWin(w, fromOtherTab) {
+    if (w === WIN) return;
+    if (inTest()) { paintWin(); if (!fromOtherTab) toast('Finish or leave the test first, then switch years.'); return; }
+    WIN = w;
+    if (!fromOtherTab) { try { window.localStorage.setItem('ilberiz_years', String(w)); } catch (e) {} }
+    paintWin();
+    Object.keys(VIEWS).forEach(function (k) { VIEWS[k].el.remove(); delete VIEWS[k]; });
+    ELS.clear();
+    buildIndex();
+    switchTo(CH[state.ch] ? state.ch : CH_ORDER[0], state.sec, true);
+    if (fromOtherTab) return;
+    SFX.play(w === 5 ? 'on' : 'off');
+    var c = CH[state.ch];
+    toast(w === 5
+      ? 'Last 5 years: board 2022–2026, specimens 2023–2027, CFPQ · ' + plural(c.all.length, 'question') + (c.hiddenOld ? ' (' + c.hiddenOld + ' older ones hidden)' : '')
+      : 'Last 10 years: every paper from 2016 · ' + plural(c.all.length, 'question'));
   }
   function syncURL() {
     try {
@@ -2857,6 +2939,11 @@
         var v = ev.newValue;
         applyTheme(v === 'light' || (v === 'system' && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark');
       } else if (ev.key === 'ilberiz_audio' || ev.key === 'ilberiz_volume') SFX.sync();
+      else if (ev.key === 'ilberiz_years') setWin(readWin(), true);
+    });
+    /* year window switch */
+    $('#yrSw').addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-win-btn]'); if (b) setWin(attr(b, 'data-win-btn') === '10' ? 10 : 5);
     });
     /* chapter picker */
     $('#chBtn').addEventListener('click', function () { if (chMenuOpen()) closeChMenu(false); else openChMenu(); });
@@ -2927,6 +3014,7 @@
     if (LS.get('heroOpen', false)) { $('#hero').classList.add('open'); $('#heroMore').setAttribute('aria-expanded', 'true'); }
     SFX.sync();
     buildIndex();
+    paintWin();
     checkIconFont();
     watchHeader();
     applyTheme(curTheme());
