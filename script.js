@@ -38,7 +38,7 @@ const LATEST_RELEASE = {
     nav: { label: 'Maths: all DPPs', href: '#/s/sub-10-math' }
 };
 
-const APP_VERSION = '17.2';
+const APP_VERSION = '17.3';
 const TELEGRAM_URL = 'https://t.me/ilberiztechziitkanpur';
 
 /* --------------------------------------------------------------------------

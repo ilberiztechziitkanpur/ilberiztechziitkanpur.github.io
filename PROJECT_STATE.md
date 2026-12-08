@@ -987,6 +987,12 @@ All subjects across the platform now feature 100% genuine ICSE Class 10 syllabus
 - **Year switch (master engine, synced to all copies):** pill `#yrSw` in the DPP top bar (own full-width line at ≤980px). Default = Last 5 yrs: board 2022–2026 (incl. 2022 Sem 1/2 and supplementary 2022+), specimens 2023–2027, CFPQ always counted (`WIN_FROM` in the engine). In 5-year mode, questions whose only appearances are older are hidden and every count, heat strip and probability is recomputed; a variation with only older appearances is dropped; a main question whose own wording is older but has recent variations stays with the note "asked before 2022". Choice stored in localStorage `ilberiz_years` ('5'/'10'), shared by all subjects and tabs; switch blocked during a test.
 - **Sounds:** ElevenLabs Sound Effects v3, "soft glass + wood" style, one sample per event in sounds/g-<event>.mp3 (tap, open, back, on, off, save, page, correct, wrong, success, error), trimmed, faded and peak-normalized (UI ticks −4…−6 dBFS, feedback −1…−2 dBFS). Old wav/mp3 samples deleted. Used by script.js (SOUND_FILES/SOUND_MAP) and the engine SFX; synth fallback kept. Source takes + raw files: papers/_handoff/sound-review/ (gitignored).
 
+### AH. Speed + cleanup — v17.3 (8 Dec 2026)
+- **Icon font subset:** Material Symbols loaded with `&icon_names=` (only icons the code uses): DPP engines 2.4 MB -> 108 KB, main site 547 KB -> 34 KB. After adding ANY new icon name (engine, pattern.js, script.js, data.js) run `node papers/_tools/icons.js` then sync-engines.js, else the new icon shows as plain text.
+- **Phones/touch:** frosted blur removed from sticky/fixed bars (main topbar, tabbar, reader bar; engine topbar + test bar), same colours, smoother scrolling. Tab switch focus uses preventScroll.
+- **Cleanup:** old site copy (.claude/worktrees/eager-faraday-6ce59a, 472 MB, v14.3) and papers/maths/stage removed from the laptop. Website already had no old DPPs; kept: english/grammar-vault (until the English DPP is live) and 27 tiny redirect pages at old DPP URLs (pending user decision).
+- **Not yet done (next speed step):** DPP pages still load every chapter's data file at start (Physics 1.7 MB); load only the open chapter first.
+
 ## 5. Protocol for Future Chats (Step-by-Step Onboarding Guide)
 
 When the user provides a new `gemini-code-*.html` file or notes PDF in any future chat:

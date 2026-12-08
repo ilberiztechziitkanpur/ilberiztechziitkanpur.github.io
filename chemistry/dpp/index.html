@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&icon_names=ad,add,adjust,animation,apps,arrow_back,article,assessment,attachment,badge,block,bolt,bookmarks,box,build,calculate,call,call_split,cancel,cards,category,change_history,check,check_circle,checklist,chevron_left,chevron_right,chips,circle,class,clear,close,code,compare_arrows,construction,create,dark_mode,delete,description,details,distance,done,draw,dropdown,edit_note,error,event,expand,expand_more,fact_check,files,filter,filter_alt_off,flag,flip,floor,folder,forward,function,functions,gavel,gif,gradient,group,groups,heat,height,help,hide,highlight,history,home,html,http,https,iframe,image,info,input,insights,inventory_2,javascript,join,keep,key,keyboard,label,language,layers,light,light_mode,lightbulb,link,list,location_on,lock,logout,looks,map,margin,menu,menu_book,message,mode,more,move,mp,nature,navigation,note,notes,opacity,pace,padding,palette,pattern,person,photo,picture_as_pdf,pill,place,play_arrow,playlist_add,print,problem,quiz,radio,refresh,remove,repeat,replay,resize,restart_alt,resume,rule,save,scale,schedule,score,scoreboard,script,search,select,sell,send,serif,settings,shadow,shift,short_text,sort,source,spellcheck,star,start,step,stop,storage,store,straight,style,subject,support,switch,sync,tab,table,table_chart,tabs,tag,target,task_alt,timer,title,toast,toolbar,topic,transform,translate,trending_up,trip,try,tune,tv,update,uppercase,verified,visibility,visibility_off,volume_off,volume_up,warning,watch,weight,width,window,work&display=block" rel="stylesheet">
   <style>
     /* ================= Tokens ================= */
     :root, [data-theme="dark"] {
@@ -798,6 +798,10 @@
       width: min(760px, calc(100vw - 24px)); max-height: min(86vh, 900px);
       padding: 0; border: 1px solid var(--line-2); border-radius: 18px;
       background: var(--bg-2); color: var(--tx); box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .7);
+    }
+    /* Performance: blurred sticky bars repaint on every scroll frame; phones/touch get the same colour without blur */
+    @media (max-width: 900px), (pointer: coarse) {
+      .topbar, .tbar { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg); }
     }
     .dlg::backdrop { background: rgba(2, 4, 8, .62); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
     .dlg.fallback { position: fixed; inset: 0; margin: auto; z-index: 300; height: fit-content; }
@@ -2869,7 +2873,7 @@
       var b = ev.target.closest('.tab'); if (!b) return;
       var s = attr(b, 'data-sec'); if (s === state.sec) return;
       switchTo(state.ch, s);
-      $('#tab-' + s).focus();
+      $('#tab-' + s).focus({ preventScroll: true });
     });
     tabs.addEventListener('keydown', function (ev) {
       if (['ArrowRight', 'ArrowLeft', 'Home', 'End'].indexOf(ev.key) < 0) return;

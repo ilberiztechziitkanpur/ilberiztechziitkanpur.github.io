@@ -1045,3 +1045,10 @@ a.set-row, button.set-row { text-align: left; border-radius: 12px; padding: 0 8p
     ::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 99px; border: 3px solid var(--bg); }
     ::-webkit-scrollbar-track { background: transparent; }
 }
+
+/* Performance (v17.3): blurred fixed bars repaint on every scroll frame; on phones/touch use the same colour without the blur */
+@media (max-width: 900px), (pointer: coarse) {
+    .topbar, .tabbar, .reader-bar { -webkit-backdrop-filter: none; backdrop-filter: none; }
+    .topbar { background: color-mix(in srgb, var(--bg) 97%, transparent); }
+    .tabbar, .reader-bar { background: color-mix(in srgb, var(--bg-raise) 98%, transparent); }
+}
