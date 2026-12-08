@@ -607,6 +607,19 @@
       background: var(--bg-4); color: var(--tx-2);
     }
     .opt-t { padding-top: 2px; min-width: 0; overflow-wrap: anywhere; }
+    /* Java code (Computer Applications) */
+    .code { margin: 12px 0 4px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--code-bg, rgba(0, 0, 0, 0.28)); overflow: hidden; max-width: 100%; }
+    .code-h { display: flex; align-items: center; gap: 6px; padding: 5px 6px 5px 12px; font-size: 12px; font-weight: 600; color: var(--tx-3); border-bottom: 1px solid var(--line); }
+    .code-h .msi { font-size: 16px; }
+    .code-cp { margin-left: auto; font: inherit; font-size: 12px; color: var(--tx-2); padding: 3px 10px; border-radius: 8px; border: 1px solid var(--line-2); background: transparent; cursor: pointer; }
+    .code-cp:hover { color: var(--tx); border-color: var(--tx-3); }
+    .code pre, .opt-code { margin: 0; font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; font-variant-ligatures: none; tab-size: 4; white-space: pre; overflow-x: auto; color: var(--tx); }
+    .code pre { padding: 12px 14px; font-size: 13.5px; line-height: 1.6; }
+    .opt-code { font-size: 13px; line-height: 1.5; padding: 2px 0; }
+    .code-out pre { color: var(--tx-2); }
+    .c-kw { color: #C4A7FF; } .c-st { color: #9BE3B0; } .c-nu { color: #F7C978; } .c-ty { color: #7DD3FC; } .c-cm { color: #6F788C; font-style: italic; }
+    [data-theme="light"] .code { --code-bg: #F3F5F9; }
+    [data-theme="light"] .c-kw { color: #7C3AED; } [data-theme="light"] .c-st { color: #15803D; } [data-theme="light"] .c-nu { color: #B45309; } [data-theme="light"] .c-ty { color: #0369A1; } [data-theme="light"] .c-cm { color: #6B7280; }
     .opt-ic { position: absolute; right: 10px; top: 11px; display: none; }
     [data-mode="practice"] .qitem:not(.answered):not(.revealed) > .q-main .opt:hover,
     .tq .opt:hover { border-color: var(--acc); background: var(--bg-4); }
@@ -1166,6 +1179,26 @@
   }
   /* answer fields are authored HTML (spec: "HTML allowed") */
   var trusted = function (s) { return mx(str(s)); };
+  /* Java code blocks (Computer Applications): escaped, lightly highlighted, kept exactly as printed */
+  var JKW = /^(abstract|boolean|break|byte|case|catch|char|class|continue|default|do|double|else|extends|final|finally|float|for|if|import|instanceof|int|interface|long|new|null|package|private|protected|public|return|short|static|super|switch|this|throw|throws|try|void|while|true|false)$/;
+  function codeHL(s) {
+    var out = '', m, re = /(\/\/[^\n]*|\/\*[\s\S]*?\*\/)|("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*')|(\b\d+(?:\.\d+)?[fFdDlL]?\b)|([A-Za-z_$][\w$]*)|([\s\S])/g;
+    s = str(s);
+    while ((m = re.exec(s))) {
+      if (m[1]) out += '<span class="c-cm">' + esc(m[1]) + '</span>';
+      else if (m[2]) out += '<span class="c-st">' + esc(m[2]) + '</span>';
+      else if (m[3]) out += '<span class="c-nu">' + m[3] + '</span>';
+      else if (m[4]) out += JKW.test(m[4]) ? '<span class="c-kw">' + m[4] + '</span>' : (/^[A-Z]/.test(m[4]) ? '<span class="c-ty">' + m[4] + '</span>' : esc(m[4]));
+      else out += esc(m[5]);
+    }
+    return out;
+  }
+  function codeHTML(s, label, out) {
+    if (!s) return '';
+    return '<div class="code' + (out ? ' code-out' : '') + '"><div class="code-h">' + icon(out ? 'play_arrow' : 'code') + '<span>' + esc(label) + '</span>' +
+      (out ? '' : '<button type="button" class="code-cp">Copy</button>') + '</div><pre><code>' + (out ? esc(s) : codeHL(s)) + '</code></pre></div>';
+  }
+  function optT(it, o) { return it.optCode ? '<pre class="opt-code"><code>' + codeHL(o) + '</code></pre>' : rt(o); }
   function strip(s) {
     return str(s).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
       .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -1386,8 +1419,8 @@
     var hasOpts = opts.length >= 2;
     var correct = (hasOpts && typeof raw.correct === 'number' && opts[raw.correct] != null) ? raw.correct : null;
     var ans = obj(raw.answer), texts = function (v) { return arr(v).map(str).filter(Boolean); };
-    var official = obj(ans.official), off = { src: str(official.src), points: texts(official.points), errors: texts(official.errors) };
-    if (!off.points.length && !off.errors.length) off = null;
+    var official = obj(ans.official), off = { src: str(official.src), points: texts(official.points), errors: texts(official.errors), code: str(official.code) };
+    if (!off.points.length && !off.errors.length && !off.code) off = null;
     var fmt = str(raw.format).toUpperCase();
     if (!fmt) fmt = parent ? (hasOpts ? (parent.objective ? parent.format : 'MCQ') : (parent.objective ? 'SHORT' : parent.format)) : (hasOpts ? 'MCQ' : (sec === 'long' ? 'LONG' : 'SHORT'));
     var topic = parent ? parent.topic : str(raw.topic);
@@ -1401,6 +1434,9 @@
       topic: topic, format: fmt,
       marks: num(raw.marks, parent ? parent.marks : (hasOpts ? 1 : 2)),
       stem: raw.stem ? str(raw.stem) : null,
+      stemCode: raw.stemCode ? str(raw.stemCode) : null,
+      code: raw.code ? str(raw.code) : null,
+      optCode: !!raw.optionsCode,
       mixed: raw.mixed ? str(raw.mixed) : null,
       picture: raw.picture ? str(raw.picture) : null,
       img: imgList(raw.img, raw.picture),
@@ -1412,7 +1448,7 @@
       seen: arr(raw.seen).filter(function (s) { return s && s.src && inWin(c.srcById[s.src]); }).map(function (s) {
         return { src: str(s.src), ref: str(s.ref), marks: num(s.marks, null), note: str(s.note), source: c.srcById[s.src] || null };
       }),
-      answer: { points: texts(ans.points), why: str(ans.why), official: off, tip: str(ans.tip), words: str(ans.words), img: ansImgs(ans.img), imgNote: str(ans.imgNote) },
+      answer: { points: texts(ans.points), why: str(ans.why), official: off, tip: str(ans.tip), words: str(ans.words), img: ansImgs(ans.img), imgNote: str(ans.imgNote), code: str(ans.code), codeLabel: str(ans.codeLabel), output: str(ans.output) },
       diff: str(raw.diff),
       difficulty: str(raw.difficulty) || (parent ? parent.difficulty : ''),
       skill: str(raw.skill) || (parent ? parent.skill : ''),
@@ -1445,7 +1481,7 @@
 
   function blobOf(it, c) {
     var tp = c.topicById[it.topic];
-    var parts = [it.id, it.q, it.stem, it.picture, tp ? tp.name : '', it.diff, it.answer.why, it.answer.tip, it.format, FORMAT_LABEL[it.format]]
+    var parts = [it.id, it.q, it.stem, it.code, it.picture, tp ? tp.name : '', it.diff, it.answer.why, it.answer.tip, it.format, FORMAT_LABEL[it.format]]
       .concat(it.options || [], it.answer.points, it.answer.official ? it.answer.official.points.concat(it.answer.official.errors) : [],
         it.seen.map(function (s) { return (s.source ? (str(s.source.label) + ' ' + srcShort(s.source)) : s.src) + ' ' + s.ref; }));
     return strip(parts.filter(Boolean).join(' • ')).toLowerCase();
@@ -1720,12 +1756,12 @@
     }).join('') + '</div>' + (a.imgNote ? '<figcaption>' + rt(a.imgNote) + '</figcaption>' : '') + '</figure>';
   }
   function mixedHTML(it) { return it.mixed ? '<div class="mixed">' + icon('call_split') + '<div><b>Mixed-chapter question</b>' + rt(it.mixed) + '</div></div>' : ''; }
-  function stemHTML(it) { return it.stem ? '<div class="stem"><span class="stem-k">Stem</span>' + rt(it.stem) + '</div>' : ''; }
+  function stemHTML(it) { return (it.stem || it.stemCode) ? '<div class="stem"><span class="stem-k">Stem</span>' + rt(it.stem || '') + codeHTML(it.stemCode, 'Code') + '</div>' : ''; }
   function optsHTML(it, act) {
-    var two = it.options.every(function (o) { return strip(o).length <= 46; }) && it.options.length % 2 === 0;
+    var two = !it.optCode && it.options.every(function (o) { return strip(o).length <= 46; }) && it.options.length % 2 === 0;
     return '<div class="opts' + (two ? ' two' : '') + '" role="group" aria-label="Options">' + it.options.map(function (o, i) {
       return '<button type="button" class="opt' + (i === it.correct && act === 'opt' ? ' is-key' : '') + '" data-act="' + act + '" data-i="' + i + '" aria-pressed="false">' +
-        '<span class="opt-l" aria-hidden="true">' + letter(i) + '</span><span class="opt-t">' + rt(o) + optImg(it, i) + '</span>' +
+        '<span class="opt-l" aria-hidden="true">' + letter(i) + '</span><span class="opt-t">' + optT(it, o) + optImg(it, i) + '</span>' +
         '<span class="opt-ic msi" aria-hidden="true">' + (i === it.correct ? 'check_circle' : 'cancel') + '</span><span class="sr-only opt-sr"></span></button>';
     }).join('') + '</div>';
   }
@@ -1745,20 +1781,21 @@
   function officialHTML(off) {
     if (!off) return '';
     return '<section class="official"><h4>' + icon('verified') + 'Official examiner note (CISCE)' + (off.src ? ' <span class="off-src">' + esc(off.src) + '</span>' : '') + '</h4>' +
-      listHTML(off.points) + (off.errors.length ? '<h5>' + icon('error') + 'Common mistakes</h5>' + listHTML(off.errors) : '') + '</section>';
+      listHTML(off.points) + codeHTML(off.code, 'Official answer program') + (off.errors.length ? '<h5>' + icon('error') + 'Common mistakes</h5>' + listHTML(off.errors) : '') + '</section>';
   }
   function tipHTML(tip, style) {
     return tip ? '<div class="tipbox"' + (style || '') + '>' + icon('lightbulb') + '<div><b>How to score full marks</b>' + trusted(tip) + '</div></div>' : '';
   }
   function chipsHTML(it) { return '<span class="chip chip-fmt">' + esc(FORMAT_LABEL[it.format] || it.format) + '</span><span class="chip">' + plural(it.marks, 'mark') + '</span>'; }
-  function promptHTML(it, id) { return mixedHTML(it) + stemHTML(it) + figureHTML(it) + '<div class="q-text"' + (id ? ' id="' + id + '"' : '') + '>' + rt(it.q) + '</div>'; }
+  function promptHTML(it, id) { return mixedHTML(it) + stemHTML(it) + figureHTML(it) + '<div class="q-text"' + (id ? ' id="' + id + '"' : '') + '>' + rt(it.q) + '</div>' + codeHTML(it.code, 'Java'); }
   function answerHTML(it, ansId) {
     var a = it.answer, h = '';
-    if (it.objective) h += '<p class="ans-key">' + icon('check_circle') + '<span>Answer: (' + letter(it.correct) + ') ' + rt(it.options[it.correct]) + '</span></p>';
+    if (it.objective) h += '<p class="ans-key">' + icon('check_circle') + '<span>Answer: (' + letter(it.correct) + ')' + (it.optCode ? '' : ' ' + rt(it.options[it.correct])) + '</span></p>';
     if (a.why) h += '<div class="why"><b>Why</b> ' + trusted(a.why) + '</div>';
     if (a.points.length) h += pointsHTML(it, 'chk');
     h += ansFigHTML(a);
-    if (!it.objective && !a.points.length && !a.official) h += '<p class="why">Marking points for this question haven’t been added yet.</p>';
+    h += codeHTML(a.code, a.codeLabel || 'Model program') + codeHTML(a.output, 'Output', true);
+    if (!it.objective && !a.points.length && !a.official && !a.code) h += '<p class="why">Marking points for this question haven’t been added yet.</p>';
     h += tipHTML(a.tip);
     if (a.words && !it.objective) h += '<span class="words">' + icon('notes') + 'Suggested length: ' + esc(a.words) + '</span>';
     h += officialHTML(a.official);
@@ -2547,7 +2584,7 @@
       promptHTML(it, 'tqh');
     if (it.objective) {
       h += '<div class="opts" role="group" aria-label="Options">' + it.options.map(function (o, i) {
-        return '<button type="button" class="opt' + (picked === i ? ' is-sel' : '') + '" data-act="tpick" data-i="' + i + '" aria-pressed="' + (picked === i) + '"><span class="opt-l" aria-hidden="true">' + letter(i) + '</span><span class="opt-t">' + rt(o) + optImg(it, i) + '</span></button>';
+        return '<button type="button" class="opt' + (picked === i ? ' is-sel' : '') + '" data-act="tpick" data-i="' + i + '" aria-pressed="' + (picked === i) + '"><span class="opt-l" aria-hidden="true">' + letter(i) + '</span><span class="opt-t">' + optT(it, o) + optImg(it, i) + '</span></button>';
       }).join('') + '</div>';
     } else {
       h += '<div class="tw"><p class="tw-hint">' + icon('edit_note') + '<span>Write your answer on paper' + (it.answer.words ? ' (' + esc(it.answer.words) + ')' : '') +
@@ -2880,6 +2917,12 @@
     });
     $('#modeSeg').addEventListener('click', function (ev) { var b = ev.target.closest('[data-mode-btn]'); if (b) setMode(attr(b, 'data-mode-btn')); });
 
+    document.addEventListener('click', function (ev) {
+      var b = ev.target.closest('.code-cp'); if (!b) return;
+      var pre = b.closest('.code').querySelector('pre');
+      var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1400); };
+      try { navigator.clipboard.writeText(pre.textContent).then(done, function () {}); } catch (e) {}
+    });
     var cards = $('#cards');
     cards.addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-act]');
