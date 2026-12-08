@@ -2228,3 +2228,5 @@ When the user provides a new `gemini-code-*.html` file or notes PDF in any futur
 - Home is deliberately simple (user: "it should not look very complex"): hero headline + 3 real numbers (from DPP localStorage `<prefix>progress`, see DPP_STORES/practiceStats in script.js), one Continue tile (result strip for DPPs), subject tiles with one square per chapter.
 - REMOVED at user request: LATEST_RELEASE block, Home "New" release card, sidebar NEW link, subject/chapter filter tabs (All / With notes / With DPPs), boxed count chips (now plain text). Do not bring them back.
 - DPP engine master retokened (cobalt, Inter Tight), synced to all 7 copies, smoke 0 errors.
+
+- v18.1: premium icon tiles (hand-drawn SVG for notes, DPPs, videos, chapters; gradient tile with soft glow) in item rows, Library, search and Continue buttons. Search chapter icon class is `node` (not `chap`, which clashes with chapter rows).

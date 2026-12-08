@@ -5,7 +5,7 @@
    with data.json as the HTTP fallback.
    ========================================================================== */
 
-const APP_VERSION = '18.0';
+const APP_VERSION = '18.1';
 const TELEGRAM_URL = 'https://t.me/ilberiztechziitkanpur';
 
 /* --------------------------------------------------------------------------
@@ -297,6 +297,17 @@ const SUBJECT_FILTERS = [
     { id: 'lang', label: 'Languages', subjects: ['sub-10-eng', 'sub-10-hin'] }
 ];
 const TYPE_ICON = { pdf: 'description', dpp: 'quiz', video: 'play_circle' };
+// Hand-drawn icons for notes / DPPs / videos / chapters (premium tiles, v18)
+const TYPE_SVG = {
+    pdf: '<path d="M7.5 3H14l5 5v11.5a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 6 19.5v-15A1.5 1.5 0 0 1 7.5 3Z"/><path d="M14 3v4.5a.5.5 0 0 0 .5.5H19"/><path d="M9 13h6M9 16.5h4"/>',
+    dpp: '<rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="m7.5 9.2 1.6 1.6 2.6-3.1"/><path d="M14.2 9.5h3"/><path d="m7.5 15.2 1.6 1.6 2.6-3.1"/><path d="M14.2 15.5h3"/>',
+    video: '<rect x="3" y="5" width="18" height="14" rx="3.5"/><path d="M10.5 9.6v4.8l4-2.4z" fill="currentColor"/>',
+    node: '<path d="m12 3.5 8.5 4.75L12 13 3.5 8.25z"/><path d="m3.5 12.5 8.5 4.75 8.5-4.75"/><path d="m3.5 16.25 8.5 4.75 8.5-4.75" opacity=".55"/>'
+};
+function typeGlyph(kind, fallback) {
+    const p = TYPE_SVG[kind];
+    return p ? `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>` : `<span class="ms">${fallback || 'circle'}</span>`;
+}
 
 function itemKind(item) {
     if (item.type === 'pdf') return 'pdf';
@@ -664,7 +675,7 @@ function itemRow(entry, { context = false } = {}) {
     return `
         <div class="item" data-subject="${entry.subject.id}">
             <a class="item-main" href="#/read/${item.id}">
-                <span class="type-ico ${k}"><span class="ms">${TYPE_ICON[k]}</span>${done ? '<span class="done-dot"><span class="ms">check</span></span>' : ''}</span>
+                <span class="type-ico ${k}">${typeGlyph(k)}${done ? '<span class="done-dot"><span class="ms">check</span></span>' : ''}</span>
                 <div class="item-text">
                     ${context ? `<div class="eyebrow">${esc(contextLine(entry))}</div>` : ''}
                     <h3>${esc(context ? item.title : itemParts(item).title)}</h3>
@@ -728,7 +739,7 @@ function pageHome() {
         const isPdf = itemKind(last.item) === 'pdf';
         const pos = lib.getPos(last.item.id);
         const paged = pos && pos.pages;
-        const more = recents.slice(1, 4).map((e) => `<a class="btn btn-sm" href="#/read/${e.item.id}" data-subject="${e.subject.id}"><span class="ms" style="color:var(--sub-ink)">${TYPE_ICON[itemKind(e.item)]}</span>${esc(truncate(itemParts(e.item).title.replace(/^Interactive\s+/i, ''), 30))}</a>`).join('');
+        const more = recents.slice(1, 4).map((e) => `<a class="btn btn-sm" href="#/read/${e.item.id}" data-subject="${e.subject.id}"><span class="btn-ico ${itemKind(e.item)}">${typeGlyph(itemKind(e.item))}</span>${esc(truncate(itemParts(e.item).title.replace(/^Interactive\s+/i, ''), 30))}</a>`).join('');
         topLeft = `
             <div class="panel continue-wrap" data-subject="${last.subject.id}">
                 <a class="continue" href="#/read/${last.item.id}">
@@ -999,12 +1010,12 @@ function openSearch(initial = '') {
         lsSet('ilberiz_searches', JSON.stringify(list));
     }
     const rowHTML = (kind, icon, title, r, attrs = '') => `<a class="result${attrs && r.i === sel ? ' sel' : ''}" href="${r.href}"${attrs} data-subject="${r.subjectId}">
-            <span class="type-ico ${kind}"><span class="ms">${icon}</span></span>
+            <span class="type-ico ${kind}">${typeGlyph(kind, icon)}</span>
             <span><strong>${title}</strong><small>${esc(r.path)}</small></span>
             <span class="ms enter">keyboard_return</span></a>`;
     const resultHTML = (r, q) => (TYPE_ICON[r.kind]
         ? rowHTML(r.kind, TYPE_ICON[r.kind], highlight(r.title, q), r, ` data-i="${r.i}" role="option"`)
-        : rowHTML('chap', r.kind === 'subject' ? 'grid_view' : 'menu_book', highlight(r.title, q), r, ` data-i="${r.i}" role="option"`));
+        : rowHTML('node', r.kind === 'subject' ? 'grid_view' : 'menu_book', highlight(r.title, q), r, ` data-i="${r.i}" role="option"`));
     const suggestHTML = (list) => `<div class="suggest">${list.map((x) => `<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
     const groupHTML = (title, html) => (html ? `<div class="search-group"><h4>${title}</h4>${html}</div>` : '');
     function paint() {

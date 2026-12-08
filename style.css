@@ -898,7 +898,6 @@ a.set-row, button.set-row { text-align: left; border-radius: 12px; padding: 0 8p
 }
 .result .type-ico { width: 38px; height: 38px; border-radius: 10px; }
 .result .type-ico .ms { font-size: 20px; }
-.result .type-ico.chap { color: var(--sub-ink); background: color-mix(in srgb, var(--sub) 14%, transparent); }
 .result strong { font-size: 0.93rem; font-weight: 650; line-height: 1.35; text-overflow: ellipsis; }
 .result small { display: block; font-size: 0.78rem; color: var(--muted); }
 .result mark { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 1px; box-shadow: inset 0 -2px 0 var(--accent-line); }
@@ -1155,3 +1154,26 @@ h1, h2, h3 { text-wrap: balance; }
 .counts { font-size: 0.84rem; color: var(--muted); font-weight: 500; }
 .subj-stats .counts { font-size: 0.9rem; }
 .chap .tags { margin-top: 4px; }
+
+/* v18.2 premium type tiles (notes / DPPs / videos / chapters) */
+.type-ico { --tc: var(--accent); --tc-ink: var(--accent-text); width: 44px; height: 44px; border: 0; border-radius: 12px; display: grid; place-items: center; color: var(--tc-ink);
+    background: linear-gradient(160deg, color-mix(in srgb, var(--tc) 26%, var(--card)) 0%, color-mix(in srgb, var(--tc) 7%, var(--card)) 100%);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tc) 34%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 8px 18px -10px color-mix(in srgb, var(--tc) 65%, transparent);
+    transition: transform 0.2s var(--ease-pop), box-shadow 0.2s; }
+.type-ico.pdf { --tc: #FF7A6B; --tc-ink: #FFA89D; }
+.type-ico.dpp { --tc: var(--accent); --tc-ink: var(--accent-text); }
+.type-ico.video { --tc: #38BDF8; --tc-ink: #7DD3FC; }
+.type-ico.node { --tc: #8B95A9; --tc-ink: var(--text-2); }
+.type-ico.pdf, .type-ico.dpp, .type-ico.video { background: linear-gradient(160deg, color-mix(in srgb, var(--tc) 26%, var(--card)) 0%, color-mix(in srgb, var(--tc) 7%, var(--card)) 100%); }
+.type-ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.result .type-ico svg { width: 20px; height: 20px; }
+[data-theme="light"] .type-ico { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tc) 30%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 6px 14px -10px color-mix(in srgb, var(--tc) 70%, transparent); }
+[data-theme="light"] .type-ico.pdf { --tc-ink: #C2412F; }
+[data-theme="light"] .type-ico.video { --tc-ink: #0369A1; }
+[data-theme="light"] .type-ico.node { --tc-ink: var(--text-2); }
+@media (hover: hover) { .item:hover .type-ico, .result:hover .type-ico { transform: translateY(-1px) scale(1.04); } }
+.type-ico .done-dot { border-color: var(--card); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); }
+.btn-ico { width: 18px; height: 18px; display: inline-grid; place-items: center; color: var(--accent-text); }
+.btn-ico.pdf { color: #FF8E80; }
+[data-theme="light"] .btn-ico.pdf { color: #C2412F; }
+.btn-ico svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
