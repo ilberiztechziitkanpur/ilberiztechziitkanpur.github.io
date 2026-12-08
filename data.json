@@ -4324,55 +4324,233 @@
                             "id": "chap-comp-1",
                             "name": "Ch 1: Revision of Class IX Java Concepts",
                             "description": "Tokens, data types, variables, operators, operator precedence and conditional statements",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-revision-dpp-mcq",
+                                    "title": "Revision of Class IX — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "139 official ICSE questions (+3 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=revision&sec=mcq",
+                                    "badge": "DPP 1 • 139 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-revision-dpp-short",
+                                    "title": "Revision of Class IX — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "119 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed; 4 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=revision&sec=short",
+                                    "badge": "DPP 2 • 119 questions • 2 Marks"
+                                },
+                                {
+                                    "id": "comp-revision-dpp-programs",
+                                    "title": "Revision of Class IX — Interactive DPP 3: Programs (Section B)",
+                                    "subtitle": "19 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=revision&sec=programs",
+                                    "badge": "DPP 3 • 19 programs • 15 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-comp-2",
                             "name": "Ch 2: Principles of Object-Oriented Programming & Classes",
                             "description": "Abstraction, encapsulation, inheritance, polymorphism, class as an object factory and state/behavior",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-classes-dpp-mcq",
+                                    "title": "Class as Basis — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "22 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=classes&sec=mcq",
+                                    "badge": "DPP 1 • 22 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-classes-dpp-short",
+                                    "title": "Class as Basis — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "12 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed; 5 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=classes&sec=short",
+                                    "badge": "DPP 2 • 12 questions • 2 Marks"
+                                },
+                                {
+                                    "id": "comp-classes-dpp-programs",
+                                    "title": "Class as Basis — Interactive DPP 3: Programs (Section B)",
+                                    "subtitle": "15 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=classes&sec=programs",
+                                    "badge": "DPP 3 • 15 programs • 15 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-comp-3",
                             "name": "Ch 3: User-Defined Methods",
                             "description": "Syntax, parameter passing (pass-by-value, pass-by-reference), return values, method overloading and pure/impure methods",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-methods-dpp-mcq",
+                                    "title": "User-defined Methods — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "26 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=methods&sec=mcq",
+                                    "badge": "DPP 1 • 26 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-methods-dpp-short",
+                                    "title": "User-defined Methods — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "9 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed; 2 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=methods&sec=short",
+                                    "badge": "DPP 2 • 9 questions • 2 Marks"
+                                },
+                                {
+                                    "id": "comp-methods-dpp-programs",
+                                    "title": "User-defined Methods — Interactive DPP 3: Programs (Section B)",
+                                    "subtitle": "15 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=methods&sec=programs",
+                                    "badge": "DPP 3 • 15 programs • 15 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-comp-4",
                             "name": "Ch 4: Constructors in Java",
                             "description": "Definition, default vs parameterized constructors, constructor overloading and 'this' keyword",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-constructors-dpp-mcq",
+                                    "title": "Constructors — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "9 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=constructors&sec=mcq",
+                                    "badge": "DPP 1 • 9 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-constructors-dpp-short",
+                                    "title": "Constructors — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "10 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed; 2 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=constructors&sec=short",
+                                    "badge": "DPP 2 • 10 questions • 2 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-comp-5",
                             "name": "Ch 5: Library Classes & Wrapper Classes",
                             "description": "Character methods (isDigit, isLetter, isUpperCase, toLowerCase), wrapper classes, auto-boxing and unboxing",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-library-dpp-mcq",
+                                    "title": "Library Classes — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "32 official ICSE questions (+3 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=library&sec=mcq",
+                                    "badge": "DPP 1 • 32 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-library-dpp-short",
+                                    "title": "Library Classes — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "29 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed; 5 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=library&sec=short",
+                                    "badge": "DPP 2 • 29 questions • 2 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-comp-6",
                             "name": "Ch 6: Encapsulation & Access Specifiers",
                             "description": "Public, private, protected access specifiers, scope of variables and data hiding",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-encapsulation-dpp-mcq",
+                                    "title": "Encapsulation — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "12 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=encapsulation&sec=mcq",
+                                    "badge": "DPP 1 • 12 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-encapsulation-dpp-short",
+                                    "title": "Encapsulation — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "7 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed; 1 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=encapsulation&sec=short",
+                                    "badge": "DPP 2 • 7 questions • 2 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-comp-7",
                             "name": "Ch 7: Arrays (Single & Double Dimensional)",
                             "description": "Array declaration, linear search, binary search, bubble sort, selection sort and 2D matrix operations",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-arrays-dpp-mcq",
+                                    "title": "Arrays — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "30 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=arrays&sec=mcq",
+                                    "badge": "DPP 1 • 30 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-arrays-dpp-short",
+                                    "title": "Arrays — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "22 official ICSE questions (+2 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=arrays&sec=short",
+                                    "badge": "DPP 2 • 22 questions • 2 Marks"
+                                },
+                                {
+                                    "id": "comp-arrays-dpp-programs",
+                                    "title": "Arrays — Interactive DPP 3: Programs (Section B)",
+                                    "subtitle": "37 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=arrays&sec=programs",
+                                    "badge": "DPP 3 • 37 programs • 15 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-comp-8",
                             "name": "Ch 8: String Handling in Java",
                             "description": "String immutability, length(), charAt(), indexOf(), substring(), toUpperCase(), equals(), compareTo(), trim()",
-                            "items": []
-                        },
-                        {
-                            "id": "chap-comp-9",
-                            "name": "Ch 9: Exception Handling in Java",
-                            "description": "Types of errors (syntax, runtime, logical), try-catch blocks and common runtime exceptions",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "comp-strings-dpp-mcq",
+                                    "title": "String Handling — Interactive DPP 1: MCQs (Section A · Q1)",
+                                    "subtitle": "27 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=strings&sec=mcq",
+                                    "badge": "DPP 1 • 27 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "comp-strings-dpp-short",
+                                    "title": "String Handling — Interactive DPP 2: Short answers (Section A · Q2)",
+                                    "subtitle": "29 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed; 5 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=strings&sec=short",
+                                    "badge": "DPP 2 • 29 questions • 2 Marks"
+                                },
+                                {
+                                    "id": "comp-strings-dpp-programs",
+                                    "title": "String Handling — Interactive DPP 3: Programs (Section B)",
+                                    "subtitle": "19 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "computer/dpp/index.html?ch=strings&sec=programs",
+                                    "badge": "DPP 3 • 19 programs • 15 Marks"
+                                }
+                            ],
+                            "featured": true
                         }
                     ]
                 }

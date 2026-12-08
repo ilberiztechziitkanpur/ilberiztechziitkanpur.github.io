@@ -25,7 +25,7 @@ const DATA = ctx.window.NM_DPP_DATA, PAT = ctx.window.NM_DPP_PATTERN;
 
 const SECS = (PAT && Array.isArray(PAT.dppSections) && PAT.dppSections.length) ? PAT.dppSections.map(d => d.id) : ['mcq', 'short', 'long'];
 const TYPES = { BOARD: 'board', BOARD_SEM1: 'board', BOARD_SEM2: 'board', SUPPLEMENTARY: 'board', SPECIMEN: 'official', CFPQ: 'official' };
-const FORMATS = ['MCQ', 'AR', 'PICTURE', 'SHORT', 'LONG', 'SOURCE', 'FILL', 'MATCH', 'NAME', 'ARRANGE', 'REASON', 'TABLE', 'NUMERICAL', 'EQUATION', 'DIAGRAM', 'OUTPUT', 'EXPRESSION', 'ERROR', 'THEORY', 'DRYRUN', 'PROGRAM'];
+const FORMATS = ['MCQ', 'AR', 'PICTURE', 'SHORT', 'LONG', 'SOURCE', 'FILL', 'MATCH', 'NAME', 'ARRANGE', 'REASON', 'TABLE', 'NUMERICAL', 'EQUATION', 'DIAGRAM', 'OUTPUT', 'EXPRESSION', 'ERROR', 'THEORY', 'DRYRUN', 'PROGRAM', 'EXTRACT', 'COMPOSITION', 'LETTER', 'NOTICE', 'EMAIL', 'COMPREHENSION', 'SUMMARY', 'GRAMMAR', 'TRANSFORM'];
 const DIFF = ['Easy', 'Medium', 'Hard'], SKILL = ['Recall', 'Understanding', 'Application', 'Analysis', 'Evaluation'], CONF = ['HIGH', 'MEDIUM', 'LOW'];
 const zeroSecs = () => Object.fromEntries(SECS.map(s => [s, 0]));
 const isStr = v => typeof v === 'string', isNum = v => typeof v === 'number' && isFinite(v);
