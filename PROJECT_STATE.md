@@ -990,7 +990,7 @@ All subjects across the platform now feature 100% genuine ICSE Class 10 syllabus
 ### AH. Speed + cleanup — v17.3 (8 Dec 2026)
 - **Icon font subset:** Material Symbols loaded with `&icon_names=` (only icons the code uses): DPP engines 2.4 MB -> 108 KB, main site 547 KB -> 34 KB. After adding ANY new icon name (engine, pattern.js, script.js, data.js) run `node papers/_tools/icons.js` then sync-engines.js, else the new icon shows as plain text.
 - **Phones/touch:** frosted blur removed from sticky/fixed bars (main topbar, tabbar, reader bar; engine topbar + test bar), same colours, smoother scrolling. Tab switch focus uses preventScroll.
-- **Cleanup:** old site copy (.claude/worktrees/eager-faraday-6ce59a, 472 MB, v14.3) and papers/maths/stage removed from the laptop. Website already had no old DPPs; kept: english/grammar-vault (until the English DPP is live) and 27 tiny redirect pages at old DPP URLs (pending user decision).
+- **Cleanup:** old site copy (.claude/worktrees/eager-faraday-6ce59a, 472 MB, v14.3) and papers/maths/stage removed from the laptop. Website already had no old DPPs; kept: english/grammar-vault (until the English DPP is live) ; the 27 old-URL redirect pages were deleted on user request (old links now 404).
 - **Not yet done (next speed step):** DPP pages still load every chapter's data file at start (Physics 1.7 MB); load only the open chapter first.
 
 ## 5. Protocol for Future Chats (Step-by-Step Onboarding Guide)
