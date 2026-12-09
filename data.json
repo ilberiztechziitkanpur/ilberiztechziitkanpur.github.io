@@ -4058,6 +4058,22 @@
                             "description": "Acts III, IV and V: Speeches of Brutus and Antony, Forum scene, tent scene, Battle of Philippi and themes",
                             "items": [
                                 {
+                                    "id": "eng-drama-dpp-mcq",
+                                    "title": "Julius Caesar — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "37 official ICSE questions (+2 variations) from Board 2025–2026, CISCE Specimens 2025 & 2027 and CISCE Competency questions (new syllabus only), shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=drama&sec=mcq",
+                                    "badge": "DPP 1 • 37 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "eng-drama-dpp-short",
+                                    "title": "Julius Caesar — Interactive DPP 2: Short answers (extracts, comprehension, grammar)",
+                                    "subtitle": "13 official ICSE questions from Board 2025–2026, CISCE Specimens 2025 & 2027 and CISCE Competency questions (new syllabus only), shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=drama&sec=short",
+                                    "badge": "DPP 2 • 13 questions • 1–4 Marks"
+                                },
+                                {
                                     "id": "eng-jc-notes-01",
                                     "title": "Julius Caesar 01 Class Notes — Act 3 Scene 1 (Part 1)",
                                     "subtitle": "Warm-up activity, Act 1 & 2 recap, line-by-line explanation of Act 3 Scene 1, character motives & MCQs",
@@ -4113,13 +4129,31 @@
                                     "file": "english/notes/Julius_Caesar_07_Class_Notes.pdf",
                                     "size": "3.9 MB"
                                 }
-                            ]
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-eng-2",
                             "name": "Ch 2: Treasure Chest — ICSE Poems",
                             "description": "All 5 Prescribed Poems: Haunted Houses, The Glove and the Lions, When Great Trees Fall, A Considerable Speck, The Power of Music",
-                            "items": [],
+                            "items": [
+                                {
+                                    "id": "eng-poems-dpp-mcq",
+                                    "title": "Poems — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "36 official ICSE questions (+2 variations) from Board 2025–2026, CISCE Specimens 2025 & 2027 and CISCE Competency questions (new syllabus only), shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=poems&sec=mcq",
+                                    "badge": "DPP 1 • 36 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "eng-poems-dpp-short",
+                                    "title": "Poems — Interactive DPP 2: Short answers (extracts, comprehension, grammar)",
+                                    "subtitle": "13 official ICSE questions from Board 2025–2026, CISCE Specimens 2025 & 2027 and CISCE Competency questions (new syllabus only), shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=poems&sec=short",
+                                    "badge": "DPP 2 • 13 questions • 1–4 Marks"
+                                }
+                            ],
                             "subchapters": [
                                 {
                                     "id": "poem-haunted-houses",
@@ -4209,13 +4243,31 @@
                                         }
                                     ]
                                 }
-                            ]
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-eng-3",
                             "name": "Ch 3: Treasure Chest — ICSE Short Stories",
                             "description": "All 5 Prescribed Stories: With the Photographer, The Elevator, The Girl Who Can, The Pedestrian, The Last Lesson",
-                            "items": [],
+                            "items": [
+                                {
+                                    "id": "eng-stories-dpp-mcq",
+                                    "title": "Short Stories — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "38 official ICSE questions (+1 variations) from Board 2025–2026, CISCE Specimens 2025 & 2027 and CISCE Competency questions (new syllabus only), shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=stories&sec=mcq",
+                                    "badge": "DPP 1 • 38 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "eng-stories-dpp-short",
+                                    "title": "Short Stories — Interactive DPP 2: Short answers (extracts, comprehension, grammar)",
+                                    "subtitle": "13 official ICSE questions from Board 2025–2026, CISCE Specimens 2025 & 2027 and CISCE Competency questions (new syllabus only), shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=stories&sec=short",
+                                    "badge": "DPP 2 • 13 questions • 1–4 Marks"
+                                }
+                            ],
                             "subchapters": [
                                 {
                                     "id": "story-photographer",
@@ -4261,7 +4313,8 @@
                                     "description": "Franz and M. Hamel's final French lesson in Alsace under Prussian occupation, importance of mother tongue",
                                     "items": []
                                 }
-                            ]
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-eng-4",
@@ -4269,12 +4322,60 @@
                             "description": "Functional Grammar Master Vault (202 Qs), 10-Yr Board PYQs (2015–2025), CFPQ Competency, Total English Test Papers 1–8, Prepositions Matrix & Transformations",
                             "items": [
                                 {
-                                    "id": "eng-functional-grammar-vault",
-                                    "title": "ICSE Class 10 Functional Grammar Master Vault — 10-Yr PYQs, CFPQ & Total English",
-                                    "subtitle": "202 Forensic Questions (98 Do As Directed Transformations & 104 Prepositions), 10-Year Board PYQs (2015–2025), Specimen & CFPQ, Total English Test Papers 1–8, Dual Instant & DPP Timed Test Modes",
+                                    "id": "eng-writing-dpp-short",
+                                    "title": "Writing — Interactive DPP 2: Short answers (extracts, comprehension, grammar)",
+                                    "subtitle": "5 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
                                     "type": "interactive",
-                                    "file": "english/grammar-vault/index.html",
-                                    "badge": "Master Vault • 202 Board & Total English Qs • Dual Modes"
+                                    "file": "english/dpp/index.html?ch=writing&sec=short",
+                                    "badge": "DPP 2 • 5 questions • 1–4 Marks"
+                                },
+                                {
+                                    "id": "eng-writing-dpp-long",
+                                    "title": "Writing — Interactive DPP 3: Long answers (composition, letter, notice, email, summary)",
+                                    "subtitle": "154 official ICSE questions (+2 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=writing&sec=long",
+                                    "badge": "DPP 3 • 154 questions • 5+ Marks"
+                                },
+                                {
+                                    "id": "eng-reading-dpp-mcq",
+                                    "title": "Comprehension — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "47 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=reading&sec=mcq",
+                                    "badge": "DPP 1 • 47 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "eng-reading-dpp-short",
+                                    "title": "Comprehension — Interactive DPP 2: Short answers (extracts, comprehension, grammar)",
+                                    "subtitle": "40 official ICSE questions (+1 variations) from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=reading&sec=short",
+                                    "badge": "DPP 2 • 40 questions • 1–4 Marks"
+                                },
+                                {
+                                    "id": "eng-reading-dpp-long",
+                                    "title": "Comprehension — Interactive DPP 3: Long answers (composition, letter, notice, email, summary)",
+                                    "subtitle": "15 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=reading&sec=long",
+                                    "badge": "DPP 3 • 15 questions • 5+ Marks"
+                                },
+                                {
+                                    "id": "eng-grammar-dpp-mcq",
+                                    "title": "Grammar — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "148 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=grammar&sec=mcq",
+                                    "badge": "DPP 1 • 148 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "eng-grammar-dpp-short",
+                                    "title": "Grammar — Interactive DPP 2: Short answers (extracts, comprehension, grammar)",
+                                    "subtitle": "148 official ICSE questions from Board 2016–2026, CISCE Specimens and CISCE Competency questions, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "english/dpp/index.html?ch=grammar&sec=short",
+                                    "badge": "DPP 2 • 148 questions • 1–4 Marks"
                                 }
                             ],
                             "featured": true,
