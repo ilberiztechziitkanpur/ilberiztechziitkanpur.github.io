@@ -4393,25 +4393,113 @@ window.COURSE_DATA = {
                             "id": "chap-hin-1",
                             "name": "Ch 1: Sahitya Sagar — Gadya Sankalan (Short Stories)",
                             "description": "Baat Athanni Ki, Kaki, Mahayagya Ka Puraskar, Netaji Ka Chashma, Apna Apna Bhagya, Bade Ghar Ki Beti",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "hin-kahani-dpp-short",
+                                    "title": "कहानियाँ — Interactive DPP 2: Short answers (extracts, apathit, vyakaran)",
+                                    "subtitle": "15 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=kahani&sec=short",
+                                    "badge": "DPP 2 • 15 questions • 1–4 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-hin-2",
                             "name": "Ch 2: Sahitya Sagar — Padya Sankalan (Poems)",
                             "description": "Kabir Ke Dohe, Sur Ke Pad, Vinay Ke Pad, Girdhar Ki Kundaliyan, Swarg Bana Sakte Hain, Wah Janmabhumi Meri",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "hin-kavita-dpp-mcq",
+                                    "title": "कविताएँ — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "1 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=kavita&sec=mcq",
+                                    "badge": "DPP 1 • 1 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "hin-kavita-dpp-short",
+                                    "title": "कविताएँ — Interactive DPP 2: Short answers (extracts, apathit, vyakaran)",
+                                    "subtitle": "16 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed; 2 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=kavita&sec=short",
+                                    "badge": "DPP 2 • 16 questions • 1–4 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-hin-3",
                             "name": "Ch 3: Naya Raasta / Ekanki Sanchay",
                             "description": "Patra parichay, kathanak, charitra chitran, mukhya sandesh evam aashay spashtikaran",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "hin-natak-dpp-mcq",
+                                    "title": "एकांकी व उपन्यास — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "3 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=natak&sec=mcq",
+                                    "badge": "DPP 1 • 3 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "hin-natak-dpp-short",
+                                    "title": "एकांकी व उपन्यास — Interactive DPP 2: Short answers (extracts, apathit, vyakaran)",
+                                    "subtitle": "28 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed; 1 mixed-chapter questions shown whole with this chapter's parts highlighted, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=natak&sec=short",
+                                    "badge": "DPP 2 • 28 questions • 1–4 Marks"
+                                }
+                            ],
+                            "featured": true
                         },
                         {
                             "id": "chap-hin-4",
                             "name": "Ch 4: Hindi Vyakaran, Nibandh evam Patra Lekhan",
                             "description": "Vakya roopantaran, samas, muhavare, ashuddhi shodhan, nibandh lekhan, prarthana patra evam apathit gadyansh",
-                            "items": []
+                            "items": [
+                                {
+                                    "id": "hin-lekhan-dpp-long",
+                                    "title": "निबंध व पत्र — Interactive DPP 3: Long answers (nibandh, patra)",
+                                    "subtitle": "84 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=lekhan&sec=long",
+                                    "badge": "DPP 3 • 84 questions • 5+ Marks"
+                                },
+                                {
+                                    "id": "hin-apathit-dpp-mcq",
+                                    "title": "अपठित गद्यांश — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "20 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=apathit&sec=mcq",
+                                    "badge": "DPP 1 • 20 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "hin-apathit-dpp-short",
+                                    "title": "अपठित गद्यांश — Interactive DPP 2: Short answers (extracts, apathit, vyakaran)",
+                                    "subtitle": "50 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=apathit&sec=short",
+                                    "badge": "DPP 2 • 50 questions • 1–4 Marks"
+                                },
+                                {
+                                    "id": "hin-vyakaran-dpp-mcq",
+                                    "title": "व्याकरण — Interactive DPP 1: MCQs and objective items",
+                                    "subtitle": "51 official ICSE questions (+1 variations) from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=vyakaran&sec=mcq",
+                                    "badge": "DPP 1 • 51 MCQs • 1 Mark"
+                                },
+                                {
+                                    "id": "hin-vyakaran-dpp-short",
+                                    "title": "व्याकरण — Interactive DPP 2: Short answers (extracts, apathit, vyakaran)",
+                                    "subtitle": "34 official ICSE questions from ICSE Board papers 2016–2026, the 2022 semester papers and CISCE Specimens, shown exactly as printed, with year tags, probability and official answers",
+                                    "type": "interactive",
+                                    "file": "hindi/dpp/index.html?ch=vyakaran&sec=short",
+                                    "badge": "DPP 2 • 34 questions • 1–4 Marks"
+                                }
+                            ],
+                            "featured": true
                         }
                     ]
                 },
