@@ -1354,7 +1354,7 @@
         code: code, meta: meta, title: str(meta.title) || code, shortTitle: str(meta.shortTitle) || str(meta.title) || code,
         chapterNo: num(meta.chapterNo, null), sources: sources, srcById: srcById, notes: notes,
         topics: topics, topicById: topicById, bySec: SECS.reduce(function (o, k) { o[k] = []; return o; }, {}), all: [],
-        hiddenOld: 0, totalAll: 0
+        hiddenOld: 0, hiddenBySec: {}, totalAll: 0
       };
       /* board-year denominators and the year strip range */
       var den = new Set(), stripYears = [], hasYear = {};
@@ -1384,7 +1384,7 @@
             if (v.seen.length || !v.hadSeen) return true;
             QMAP.delete(v.id); return false;
           });
-          if (it.hadSeen && !allSeen(it).length) { dropQ(it); c.hiddenOld++; return; }
+          if (it.hadSeen && !allSeen(it).length) { dropQ(it); c.hiddenOld++; c.hiddenBySec[raw.sec] = (c.hiddenBySec[raw.sec] || 0) + 1; return; }
         }
         c.bySec[raw.sec].push(it); c.all.push(it);
       });
@@ -2250,6 +2250,14 @@
     if (!empty) return;
     var scanned = c.sources.filter(found).length;
     var others = SECS.filter(function (s) { return s !== state.sec && c.bySec[s].length; });
+    var older = WIN !== 10 ? (c.hiddenBySec[state.sec] || 0) : 0;
+    if (older) {
+      box.innerHTML = icon('history') + '<h2>No ' + esc(SEC_META[state.sec].noun) + ' questions from this chapter in the last 5 years</h2>' +
+        '<p>' + plural(older, 'older question', 'older questions') + ' (board 2016–2020 and older specimens) ' + (older === 1 ? 'is' : 'are') + ' hidden by the Last 5 yrs view. Switch to Last 10 yrs to practise ' + (older === 1 ? 'it' : 'them') + '.</p>' +
+        '<div class="row"><button type="button" class="btn" data-win-go="10">' + icon('history') + 'Show Last 10 yrs (' + older + ')</button>' +
+        others.map(function (s) { return '<button type="button" class="btn" data-sec-go="' + s + '">' + icon(SEC_META[s].icon) + 'Go to ' + esc(SEC_META[s].full) + ' (' + c.bySec[s].length + ')</button>'; }).join('') + '</div>';
+      return;
+    }
     box.innerHTML = icon('inventory_2') + '<h2>No questions from this section have appeared in the official papers yet</h2>' +
       '<p>' + (scanned ? plural(scanned, 'paper or document', 'papers and documents') + ' were checked for ' + esc(c.shortTitle) + ', and none asked a ' + esc(SEC_META[state.sec].noun) + ' question from this chapter. ' : '') +
       'Nothing is invented here, so this section stays empty until a real question appears.</p>' +
@@ -2955,6 +2963,7 @@
       var cf = ev.target.closest('[data-act="clear-filters"], #btnClearFilters2'); if (cf) { clearFilters(); return; }
       var op = ev.target.closest('[data-open]');
       if (op) { if (attr(op, 'data-open') === 'blueprint') openBlueprint(); else openSources(); return; }
+      var wg = ev.target.closest('[data-win-go]'); if (wg) { setWin(10); return; }
       var sg = ev.target.closest('[data-sec-go]'); if (sg) switchTo(state.ch, attr(sg, 'data-sec-go'));
     });
     $('#btnRevision').addEventListener('click', function () {
