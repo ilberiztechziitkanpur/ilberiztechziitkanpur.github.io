@@ -117,6 +117,7 @@ ILBERIZ TECHZ IIT KANPUR/
 │       ├── Julius_Caesar_05_Class_Notes.pdf (4.0 MB) — Act 3 Scene 3: Killing of Cinna the Poet, mind maps & PYQs
 │       ├── Julius_Caesar_06_Class_Notes.pdf (2.9 MB) — Act 4 Scene 1: Triumvirate meeting, character analysis & grammar
 │       ├── Julius_Caesar_07_Class_Notes.pdf (3.9 MB) — Act 4 Scene 2 & 3 (Part 1): Sardis camp, Quarrel Scene & itching palm
+│       ├── Julius_Caesar_08_Class_Notes.pdf (6.8 MB) — Act 4 Scene 3 (Part 2): Quarrel & reconciliation, Poet, Portia's death, Philippi debate, Caesar's Ghost & MCQs (57 slides)
 │       ├── Treasure_Chest_Poetry_01_Class_Notes.pdf (2.3 MB) — Haunted Houses (Part 1): Stanzas 1–5, H.W. Longfellow & MCQs
 │       ├── Treasure_Chest_Poetry_02_Class_Notes.pdf (4.5 MB) — Haunted Houses (Part 2): Stanzas 6–10, Bridge of Light & PYQ-2025
 │       ├── Treasure_Chest_Poetry_03_Class_Notes.pdf (3.9 MB) — The Glove and the Lions: Leigh Hunt, King Francis & Count de Lorge
@@ -190,7 +191,8 @@ ILBERIZ TECHZ IIT KANPUR/
 │       ├── Ammonia_02_Class_Notes.pdf (5.7 MB) — Ch 8B: Funnel recap, Ammonia discovery, structure, lab prep from NH4Cl + Ca(OH)2, drying with CaO (41 slides)
 │       ├── Ammonia_03_Class_Notes.pdf (5.0 MB) — Ch 8B: Haber's process, physical/chemical properties, fountain experiment, gas tests & MCQs (51 slides)
 │       ├── Nitric_Acid_04_Class_Notes.pdf (5.7 MB) — Ch 8C: Lab prep from KNO3/NaNO3, Ostwald's process, oxidising properties, action on metals, brown ring test (51 slides)
-│       └── Sulphuric_Acid_05_Class_Notes.pdf (5.0 MB) — Ch 8D: Contact Process, physical/chemical properties, non-volatile acid displacements, dehydrating vs oxidising agent (49 slides)
+│       ├── Sulphuric_Acid_05_Class_Notes.pdf (5.0 MB) — Ch 8D: Contact Process, physical/chemical properties, non-volatile acid displacements, dehydrating vs oxidising agent (49 slides)
+│       └── Organic_Chemistry_01_Class_Notes.pdf (3.4 MB) — Ch 9 (Lecture 01): Organic compounds & early history, Vital Force Theory, Wohler's urea synthesis, modern definition & exceptions, covalent bond recap, versatile nature of carbon (tetravalency, multiple bonds, catenation) (32 slides)
 ├── Video_Downloader/                # EXCLUDED / UNTOUCHED (Independent utility — DO NOT TOUCH OR COMMIT)
 ├── data.js                          # Course hierarchy, chapters, and file pointers (Offline & Online)
 ├── data.json                        # JSON mirror of course hierarchy (Fetched via HTTP)
@@ -2230,3 +2232,7 @@ When the user provides a new `gemini-code-*.html` file or notes PDF in any futur
 - DPP engine master retokened (cobalt, Inter Tight), synced to all 7 copies, smoke 0 errors.
 
 - v18.1: premium icon tiles (hand-drawn SVG for notes, DPPs, videos, chapters; gradient tile with soft glow) in item rows, Library, search and Continue buttons. Search chapter icon class is `node` (not `chap`, which clashes with chapter rows).
+
+- v18.6 (13 Dec 2026): Ingested `Organic Chemistry 01 Class Notes.pdf` (3.4 MB, 32 slides, By-Sunil Sir / PW Victory 2027) -> `chemistry/notes/Organic_Chemistry_01_Class_Notes.pdf` and removed raw file from `C:\Users\ASUS\Downloads\`. Added item `chem-organic-notes-01` under `chap-chem-12` ("Ch 9: Organic Chemistry") in `data.json` and `data.js` (now 122 PDFs total, 6 Chemistry PDFs). Bumped cache/SW version to `18.6` across `index.html`, `script.js`, and `sw.js` (keeping v18 Console layout without `LATEST_RELEASE`).
+
+- v18.7 (13 Dec 2026): Ingested `Novel- Julius Caesar 08  Class Notes.pdf` (6.8 MB, 57 slides, Nupur Ma'am / PW Victory 2027) -> `english/notes/Julius_Caesar_08_Class_Notes.pdf` and removed raw file from `C:\Users\ASUS\Downloads\`. Added item `eng-jc-notes-08` ("Julius Caesar 08 Class Notes — Act 4 Scene 3 (Part 2)") under `chap-eng-1` in `data.json` and `data.js` (now 123 PDFs total, 8 Julius Caesar PDFs). Bumped cache/SW version to `18.7` across `index.html`, `script.js`, and `sw.js`.

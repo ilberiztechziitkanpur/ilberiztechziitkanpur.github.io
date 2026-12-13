@@ -1784,6 +1784,14 @@ window.COURSE_DATA = {
                                     "type": "interactive",
                                     "file": "chemistry/dpp/index.html?ch=organic&sec=secb",
                                     "badge": "DPP 3 • 67 questions • 2–4 Marks"
+                                },
+                                {
+                                    "id": "chem-organic-notes-01",
+                                    "title": "Organic Chemistry 01 Class Notes",
+                                    "subtitle": "Organic Compounds & Early History (Vital Force Theory, Wohler's Urea Synthesis), Modern Definition & Exceptions, Covalent Bond Recap (Shared & Lone Pairs), Versatile Nature of Carbon (Tetravalency, Multiple Bonds, Catenation)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_01_Class_Notes.pdf",
+                                    "size": "3.4 MB"
                                 }
                             ],
                             "featured": true
@@ -4128,6 +4136,14 @@ window.COURSE_DATA = {
                                     "type": "pdf",
                                     "file": "english/notes/Julius_Caesar_07_Class_Notes.pdf",
                                     "size": "3.9 MB"
+                                },
+                                {
+                                    "id": "eng-jc-notes-08",
+                                    "title": "Julius Caesar 08 Class Notes — Act 4 Scene 3 (Part 2)",
+                                    "subtitle": "Act 4 Scene 3 line-by-line explanation & paraphrase: Brutus-Cassius quarrel & reconciliation, Poet's interruption, Portia's death & Stoicism, proscriptions, Philippi march debate ('tide in the affairs of men'), Caesar's Ghost & Specimen/Competency MCQs",
+                                    "type": "pdf",
+                                    "file": "english/notes/Julius_Caesar_08_Class_Notes.pdf",
+                                    "size": "6.8 MB"
                                 }
                             ],
                             "featured": true
