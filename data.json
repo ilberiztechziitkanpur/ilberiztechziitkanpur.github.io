@@ -4314,7 +4314,16 @@
                                     "name": "Story 1: With the Photographer",
                                     "author": "Stephen Leacock",
                                     "description": "Humorous satire on studio photographer's distortions, human vanity and natural identity",
-                                    "items": []
+                                    "items": [
+                                        {
+                                            "id": "eng-tc-prose-01",
+                                            "title": "With the Photographer (Part 1) — Treasure Chest Prose 01 Class Notes",
+                                            "subtitle": "Stephen Leacock's humorous satire on artificiality & ego: author bio, satire, irony & sarcasm, line-by-line explanation, MCQs (incl. SPQ), mind map, keywords & figures of speech",
+                                            "type": "pdf",
+                                            "file": "english/notes/Treasure_Chest_Prose_01_Class_Notes.pdf",
+                                            "size": "3.7 MB"
+                                        }
+                                    ]
                                 },
                                 {
                                     "id": "story-elevator",

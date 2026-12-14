@@ -5,7 +5,7 @@
    with data.json as the HTTP fallback.
    ========================================================================== */
 
-const APP_VERSION = '18.10';
+const APP_VERSION = '18.11';
 const TELEGRAM_URL = 'https://t.me/ilberiztechziitkanpur';
 
 /* --------------------------------------------------------------------------
