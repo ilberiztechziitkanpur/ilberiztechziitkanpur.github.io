@@ -4322,6 +4322,14 @@ window.COURSE_DATA = {
                                             "type": "pdf",
                                             "file": "english/notes/Treasure_Chest_Prose_01_Class_Notes.pdf",
                                             "size": "3.7 MB"
+                                        },
+                                        {
+                                            "id": "eng-tc-prose-02",
+                                            "title": "With the Photographer (Part 2) — Treasure Chest Prose 02 Class Notes",
+                                            "subtitle": "Part 2 line-by-line explanation (Saturday proof, Delphide & Sulphide processes, 'worthless bauble' speech), Central Idea, Themes, Humour & Tone, Mind Map, Keywords & ICSE 2025/2026 PYQs",
+                                            "type": "pdf",
+                                            "file": "english/notes/Treasure_Chest_Prose_02_Class_Notes.pdf",
+                                            "size": "2.9 MB"
                                         }
                                     ]
                                 },
