@@ -4160,6 +4160,14 @@ window.COURSE_DATA = {
                                     "type": "pdf",
                                     "file": "english/notes/Julius_Caesar_10_Class_Notes.pdf",
                                     "size": "5.1 MB"
+                                },
+                                {
+                                    "id": "eng-jc-notes-11",
+                                    "title": "Julius Caesar 11 Class Notes — Act 5 Scene 5 & Composition",
+                                    "subtitle": "Act 5 Scene 5 line-by-line explanation & Competency MCQs (Brutus' last friends, Caesar's Ghost, Strato & Brutus' death, Antony's 'noblest Roman' tribute, Octavius' burial order) + Writing Skills Composition (Descriptive, Short Story, Argumentative, Narrative, Picture Composition & 5-sense imagery/PYQs)",
+                                    "type": "pdf",
+                                    "file": "english/notes/Julius_Caesar_11_Class_Notes.pdf",
+                                    "size": "9.6 MB"
                                 }
                             ],
                             "featured": true
