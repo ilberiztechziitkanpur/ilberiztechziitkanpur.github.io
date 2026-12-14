@@ -4152,6 +4152,14 @@ window.COURSE_DATA = {
                                     "type": "pdf",
                                     "file": "english/notes/Julius_Caesar_09_Class_Notes.pdf",
                                     "size": "5.2 MB"
+                                },
+                                {
+                                    "id": "eng-jc-notes-10",
+                                    "title": "Julius Caesar 10 Class Notes — Act 5 Scene 3, 4 & 5",
+                                    "subtitle": "Act 5 Scene 3 & 4 line-by-line explanation: Pindarus' report & Cassius' death, Titinius' wreath & suicide, Brutus' tribute ('last of all the Romans'), Young Cato, Lucilius' loyalty to Brutus, Specimen 2025 & Competency MCQs",
+                                    "type": "pdf",
+                                    "file": "english/notes/Julius_Caesar_10_Class_Notes.pdf",
+                                    "size": "5.1 MB"
                                 }
                             ],
                             "featured": true

@@ -119,6 +119,7 @@ ILBERIZ TECHZ IIT KANPUR/
 │       ├── Julius_Caesar_07_Class_Notes.pdf (3.9 MB) — Act 4 Scene 2 & 3 (Part 1): Sardis camp, Quarrel Scene & itching palm
 │       ├── Julius_Caesar_08_Class_Notes.pdf (6.8 MB) — Act 4 Scene 3 (Part 2): Quarrel & reconciliation, Poet, Portia's death, Philippi debate, Caesar's Ghost & MCQs (57 slides)
 │       ├── Julius_Caesar_09_Class_Notes.pdf (5.2 MB) — Act 5 Scene 1 & 2: Philippi parley, Hybla bees, Cassius' omens, Stoicism & farewell, Messala orders & MCQs (43 slides)
+│       ├── Julius_Caesar_10_Class_Notes.pdf (5.1 MB) — Act 5 Scene 3, 4 & 5: Cassius & Titinius' deaths, Brutus' tribute, Young Cato, Lucilius' loyalty & Specimen/Competency MCQs (44 slides)
 │       ├── Treasure_Chest_Poetry_01_Class_Notes.pdf (2.3 MB) — Haunted Houses (Part 1): Stanzas 1–5, H.W. Longfellow & MCQs
 │       ├── Treasure_Chest_Poetry_02_Class_Notes.pdf (4.5 MB) — Haunted Houses (Part 2): Stanzas 6–10, Bridge of Light & PYQ-2025
 │       ├── Treasure_Chest_Poetry_03_Class_Notes.pdf (3.9 MB) — The Glove and the Lions: Leigh Hunt, King Francis & Count de Lorge
@@ -2239,3 +2240,5 @@ When the user provides a new `gemini-code-*.html` file or notes PDF in any futur
 - v18.7 (13 Dec 2026): Ingested `Novel- Julius Caesar 08  Class Notes.pdf` (6.8 MB, 57 slides, Nupur Ma'am / PW Victory 2027) -> `english/notes/Julius_Caesar_08_Class_Notes.pdf` and removed raw file from `C:\Users\ASUS\Downloads\`. Added item `eng-jc-notes-08` ("Julius Caesar 08 Class Notes — Act 4 Scene 3 (Part 2)") under `chap-eng-1` in `data.json` and `data.js` (now 123 PDFs total, 8 Julius Caesar PDFs). Bumped cache/SW version to `18.7` across `index.html`, `script.js`, and `sw.js`.
 
 - v18.8 (14 Dec 2026): Ingested `Novel- Julius Caesar 09  Class Notes.pdf` (5.2 MB, 43 slides, Nupur Ma'am / PW Victory 2027) -> `english/notes/Julius_Caesar_09_Class_Notes.pdf` and removed raw file from `C:\Users\ASUS\Downloads\`. Added item `eng-jc-notes-09` ("Julius Caesar 09 Class Notes — Act 5 Scene 1 & 2") under `chap-eng-1` in `data.json` and `data.js` (now 124 PDFs total, 9 Julius Caesar PDFs). Bumped cache/SW version to `18.8` across `index.html`, `script.js`, and `sw.js`.
+
+- v18.9 (14 Dec 2026): Ingested `Novel- Julius Caesar 10  Class Notes.pdf` (5.1 MB, 44 slides, Nupur Ma'am / PW Victory 2027) -> `english/notes/Julius_Caesar_10_Class_Notes.pdf` and removed raw file from `C:\Users\ASUS\Downloads\`. Added item `eng-jc-notes-10` ("Julius Caesar 10 Class Notes — Act 5 Scene 3, 4 & 5") under `chap-eng-1` in `data.json` and `data.js` (now 125 PDFs total, 10 Julius Caesar PDFs). Bumped cache/SW version to `18.9` across `index.html`, `script.js`, and `sw.js`.
