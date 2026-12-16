@@ -1792,6 +1792,70 @@ window.COURSE_DATA = {
                                     "type": "pdf",
                                     "file": "chemistry/notes/Organic_Chemistry_01_Class_Notes.pdf",
                                     "size": "3.4 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-02",
+                                    "title": "Organic Chemistry 02 Class Notes",
+                                    "subtitle": "Saturated & Unsaturated Hydrocarbons (Alkanes, Alkenes, Alkynes General Formulas), Covalent Bond Count Trick, Classification of Organic Compounds - Part I (Straight & Branched Chains)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_02_Class_Notes.pdf",
+                                    "size": "2.5 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-03",
+                                    "title": "Organic Chemistry 03 Class Notes",
+                                    "subtitle": "Classification of Organic Compounds - Part II (Cyclic/Alicyclic Cycloalkanes, Cycloalkenes, Cycloalkynes & Aromatic Benzene Kekule Structure), Common or Trivial Nomenclature (Formic/Acetic Acid, Need for IUPAC)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_03_Class_Notes.pdf",
+                                    "size": "2.2 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-04",
+                                    "title": "Organic Chemistry 04 Class Notes",
+                                    "subtitle": "Functional Groups in One Shot (Heteroatoms, Alkyl Groups, Haloalkanes, Alcohol, Aldehyde, Ketone, Carboxylic Acid, Ester, Alkene & Alkyne Functional Groups & Practice)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_04_Class_Notes.pdf",
+                                    "size": "1.9 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-05",
+                                    "title": "Organic Chemistry 05 Class Notes",
+                                    "subtitle": "IUPAC Nomenclature Rules (Longest Chain, First Locant Rule, Prefix + Root + Suffix), Practice Examples & Butanoic Acid MCQ, Homologous Series (-CH2 / 14 u & Properties)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_05_Class_Notes.pdf",
+                                    "size": "2.5 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-06",
+                                    "title": "Organic Chemistry 06 Class Notes",
+                                    "subtitle": "Chain Isomerism (n/iso/neo-Butane & Pentane), Physical Properties of Methane & Ethane, Preparation of Alkanes (Decarboxylation with Soda Lime NaOH + CaO, Lab Prep of Methane & Ethane)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_06_Class_Notes.pdf",
+                                    "size": "2.7 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-07",
+                                    "title": "Organic Chemistry 07 Class Notes",
+                                    "subtitle": "Preparation & Properties of Alkanes (Reduction of Iodomethane/Bromoethane, Complete Combustion, Halogenation Substitution of Methane/Ethane, Uses), Preparation of Ethene (Dehydration with Conc. H2SO4) & Ethyne (from CaC2)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_07_Class_Notes.pdf",
+                                    "size": "2.9 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-08",
+                                    "title": "Organic Chemistry 08 Class Notes",
+                                    "subtitle": "Preparation of Alkenes & Alkynes - Part II (Dehydrohalogenation with Alc. KOH), Ethanol & Ethanoic Acid (Rectified Spirit, Absolute/Spurious/Denatured Alcohol, Glacial Acetic Acid, Reactions with Na, Combustion, Esterification, Uses)",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_08_Class_Notes.pdf",
+                                    "size": "2.9 MB"
+                                },
+                                {
+                                    "id": "chem-organic-notes-09",
+                                    "title": "Organic Chemistry 09 Class Notes",
+                                    "subtitle": "Position & Functional Group Isomerism (Propan-1-ol/2-ol, But-1-ene/2-ene, Aldehyde/Ketone, Ester/Acid, Alcohol/Ether), IUPAC Nomenclature of Ether (Alkoxyalkanes), ICSE PYQs & CFQs Practice",
+                                    "type": "pdf",
+                                    "file": "chemistry/notes/Organic_Chemistry_09_Class_Notes.pdf",
+                                    "size": "2.6 MB"
                                 }
                             ],
                             "featured": true
