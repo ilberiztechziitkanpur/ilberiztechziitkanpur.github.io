@@ -56,11 +56,11 @@ async function networkFirst(request, cacheName, isNavigation) {
   } catch (err) {
     const cached = (await cache.match(request)) ||
       (await caches.match(request, { ignoreSearch: isNavigation })) ||
-      (isNavigation ? await caches.match('index.html') : undefined);
+      (isNavigation && cacheName === SHELL ? await cache.match('index.html') : undefined);
     if (cached) return cached;
     if (isNavigation) {
       return new Response(
-        '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><body style="font:16px system-ui;background:#090B11;color:#ECEFF3;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px"><div><h2>You are offline</h2><p>This page has not been saved on this device yet. Connect to the internet once and it will work offline next time.</p><p><a style="color:#8AB4FF" href="./">Back to home</a></p></div>',
+        '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><body style="font:16px system-ui;background:#090B11;color:#ECEFF3;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px"><div><h2>You are offline</h2><p>This page has not been saved on this device yet. Connect to the internet once and it will work offline next time.</p><p><a style="color:#8AB4FF" href="' + self.registration.scope + '" target="_top">Back to home</a></p></div>',
         { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }
       );
     }
@@ -150,7 +150,8 @@ self.addEventListener('fetch', (event) => {
       return;
     }
     if (request.mode === 'navigate') {
-      const isShell = /\/(index\.html)?$/.test(url.pathname) && url.pathname.split('/').filter(Boolean).length <= 1;
+      const root = new URL(self.registration.scope).pathname;
+      const isShell = url.pathname === root || url.pathname === root + 'index.html';
       event.respondWith(networkFirst(request, isShell ? SHELL : PAGES, true));
       return;
     }
