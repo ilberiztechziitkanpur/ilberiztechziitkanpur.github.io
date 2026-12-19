@@ -44,8 +44,9 @@ ILBERIZ TECHZ IIT KANPUR/
 │   │   └── index.html               # 48 Most Expected Theory Qs, 190+ Variations, Dual-Tab Drawer, Blur Mode
 │   ├── waste/                       # Chapter 9: Waste Management Theory Master DPP Vault
 │   │   └── index.html               # 50 Most Expected Theory Qs, 200+ Variations, Methods & 3Rs Drawer, Blur Mode
-│   ├── notes/                       # All 19 ICSE Class 10 Geography PDF notes
-│   │   ├── Climate_01_Class_Notes.pdf ... Climate_05_Class_Notes.pdf (5 files)
+│   ├── notes/                       # All 24 ICSE Class 10 Geography PDF notes
+│   │   ├── Climate_01_Class_Notes.pdf ... Climate_05_Class_Notes.pdf (5 files, Sameer Sir)
+│   │   ├── Climate_Kunal_Sir_01_Class_Notes.pdf ... Climate_Kunal_Sir_05_Class_Notes.pdf (5 files, Kunal Sir)
 │   │   ├── Soil_Resources_01_Class_Notes.pdf ... Soil_Resources_03_Class_Notes.pdf (3 files)
 │   │   ├── Natural_Vegetation_01_Class_Notes.pdf ... Natural_Vegetation_03_Class_Notes.pdf (3 files)
 │   │   ├── Water_Resources_01_Class_Notes.pdf ... Water_Resources_02_Class_Notes.pdf (2 files)
@@ -2257,3 +2258,4 @@ When the user provides a new `gemini-code-*.html` file or notes PDF in any futur
 - v18.11 (14 Dec 2026): Ingested `Treasure Chest  PROSE 01 Class Notes.pdf` (3.7 MB, 33 slides, Nupur Ma'am / PW Victory 2027) -> `english/notes/Treasure_Chest_Prose_01_Class_Notes.pdf` and removed raw file from `C:\Users\ASUS\Downloads\`. Added item `eng-tc-prose-01` ("With the Photographer (Part 1) — Treasure Chest Prose 01 Class Notes") under `chap-eng-3` -> `story-photographer` in `data.json` and `data.js` (now 127 PDFs total, 2 Treasure Chest Prose PDFs). Bumped cache/SW version to `18.11` across `index.html`, `script.js`, and `sw.js`.
 - v18.12 (14 Dec 2026): Ingested `Treasure Chest  PROSE 02 Class Notes .pdf` (2.9 MB, 27 slides, Nupur Ma'am / PW Victory 2027) -> `english/notes/Treasure_Chest_Prose_02_Class_Notes.pdf` and removed raw file from `C:\Users\ASUS\Downloads\`. Added item `eng-tc-prose-02` ("With the Photographer (Part 2) — Treasure Chest Prose 02 Class Notes") under `chap-eng-3` -> `story-photographer` in `data.json` and `data.js` (now 128 PDFs total, 3 Treasure Chest Prose PDFs). Bumped cache/SW version to `18.12` across `index.html`, `script.js`, and `sw.js`.
 - v18.13 (16 Dec 2026): Ingested `Organic Chemistry 02` through `09` Class Notes (8 PDFs, 21.2 MB total, 199 slides) -> `chemistry/notes/Organic_Chemistry_0{2..9}_Class_Notes.pdf` and removed raw files from `C:\Users\ASUS\Downloads\`. Added items `chem-organic-notes-02` through `chem-organic-notes-09` under `chap-chem-12` in `data.json` and `data.js` (now 470 items, 136 PDFs total, 9 Organic Chemistry PDFs). Bumped cache/SW version to `18.13` across `index.html`, `script.js`, and `sw.js`.
+- v18.15 (19 Dec 2026) — Geography → Climate offers a choice of Sameer Sir or Kunal Sir with five PDFs per teacher. Both catalogues use the existing subchapter routes and preserve the original note IDs.

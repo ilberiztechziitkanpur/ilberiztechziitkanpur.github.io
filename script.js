@@ -5,7 +5,7 @@
    with data.json as the HTTP fallback.
    ========================================================================== */
 
-const APP_VERSION = '18.13';
+const APP_VERSION = '18.15';
 const TELEGRAM_URL = 'https://t.me/ilberiztechziitkanpur';
 
 /* --------------------------------------------------------------------------
@@ -816,7 +816,7 @@ function chapterRow(subject, node, parent) {
     const c = countItems(allItems(node));
     const lbl = chapterLabel(node.name, parent && parent.name);
     const subs = node.subchapters || [];
-    const tags = countChips(c, { lead: subs.length ? plural(subs.length, ...topicWords(node)) : '' });
+    const tags = countChips(c, { lead: subs.length && !node.subchapterHeading ? plural(subs.length, ...topicWords(node)) : '' });
     const numInner = lbl.num ? esc(lbl.num) : `<span class="ms">${esc(node.icon || 'auto_stories')}</span>`;
     return `
         <a class="chap${c.total ? '' : ' empty'}" href="${nodeHref(subject, node, parent)}" data-subject="${subject.id}" data-has-notes="${c.notes > 0}" data-has-dpps="${c.dpps > 0}">
@@ -867,6 +867,10 @@ function pageChapter(subjectId, chapterId, subId) {
     const dpps = entries.filter((e) => itemKind(e.item) === 'dpp');
     const notes = entries.filter((e) => itemKind(e.item) !== 'dpp');
     const subs = !sc && chapter.subchapters ? chapter.subchapters : [];
+    const subchapterHeading = node.subchapterHeading;
+    const subchapterList = subs.length
+        ? `<section class="section">${sectionHead(subchapterHeading || topicWords(chapter)[2])}<div class="chap-list">${subs.map((s) => chapterRow(subject, s, chapter)).join('')}</div></section>`
+        : '';
     const c = countItems(allItems(node));
     const eyebrow = sc ? `${subject.name} · ${shortLabel(parentLbl)}` : subject.name;
     const backHref = sc ? `#/s/${subject.id}/${chapter.id}` : `#/s/${subject.id}`;
@@ -885,9 +889,10 @@ function pageChapter(subjectId, chapterId, subId) {
                     ${countChips(c)}
                 </div>` : ''}
             </div>
-            ${dpps.length ? `<section class="section" style="margin-top:8px">${sectionHead(subs.length ? 'Unit practice' : 'Practice (PYQ DPPs)')}<div class="dpp-grid">${dpps.map(dppCard).join('')}</div></section>` : ''}
+            ${subchapterHeading ? subchapterList : ''}
+            ${dpps.length ? `<section class="section" style="margin-top:8px">${sectionHead(subs.length && !subchapterHeading ? 'Unit practice' : 'Practice (PYQ DPPs)')}<div class="dpp-grid">${dpps.map(dppCard).join('')}</div></section>` : ''}
             ${notes.length ? `<section class="section">${sectionHead(subs.length ? 'Unit notes' : 'Class notes')}<div class="item-list two">${notes.map((e) => itemRow(e)).join('')}</div></section>` : ''}
-            ${subs.length ? `<section class="section">${sectionHead(topicWords(chapter)[2])}<div class="chap-list">${subs.map((s) => chapterRow(subject, s, chapter)).join('')}</div></section>` : ''}
+            ${subchapterHeading ? '' : subchapterList}
             ${items.length || subs.length ? '' : emptyState('hourglass_top', 'Notes for this chapter are on the way',
                 `Join the Telegram group to hear the moment they are published. Other chapters of ${esc(subject.name)} may already have notes.`,
                 `<a class="btn" href="${backHref}"><span class="ms">arrow_back</span>Back to ${esc(sc ? (parentLbl.short || 'unit') : subject.name)}</a>
