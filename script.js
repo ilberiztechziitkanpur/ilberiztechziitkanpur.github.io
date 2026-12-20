@@ -5,7 +5,7 @@
    with data.json as the HTTP fallback.
    ========================================================================== */
 
-const APP_VERSION = '18.15';
+const APP_VERSION = '18.16';
 const TELEGRAM_URL = 'https://t.me/ilberiztechziitkanpur';
 
 /* --------------------------------------------------------------------------
@@ -868,6 +868,7 @@ function pageChapter(subjectId, chapterId, subId) {
     const notes = entries.filter((e) => itemKind(e.item) !== 'dpp');
     const subs = !sc && chapter.subchapters ? chapter.subchapters : [];
     const subchapterHeading = node.subchapterHeading;
+    const isTeacherPage = sc && chapter.subchapterHeading;
     const subchapterList = subs.length
         ? `<section class="section">${sectionHead(subchapterHeading || topicWords(chapter)[2])}<div class="chap-list">${subs.map((s) => chapterRow(subject, s, chapter)).join('')}</div></section>`
         : '';
@@ -893,8 +894,9 @@ function pageChapter(subjectId, chapterId, subId) {
             ${dpps.length ? `<section class="section" style="margin-top:8px">${sectionHead(subs.length && !subchapterHeading ? 'Unit practice' : 'Practice (PYQ DPPs)')}<div class="dpp-grid">${dpps.map(dppCard).join('')}</div></section>` : ''}
             ${notes.length ? `<section class="section">${sectionHead(subs.length ? 'Unit notes' : 'Class notes')}<div class="item-list two">${notes.map((e) => itemRow(e)).join('')}</div></section>` : ''}
             ${subchapterHeading ? '' : subchapterList}
-            ${items.length || subs.length ? '' : emptyState('hourglass_top', 'Notes for this chapter are on the way',
-                `Join the Telegram group to hear the moment they are published. Other chapters of ${esc(subject.name)} may already have notes.`,
+            ${items.length || subs.length ? '' : emptyState('hourglass_top', isTeacherPage ? 'Coming soon' : 'Notes for this chapter are on the way',
+                isTeacherPage ? `Class notes from ${esc(node.name)} haven’t been uploaded yet.`
+                    : `Join the Telegram group to hear the moment they are published. Other chapters of ${esc(subject.name)} may already have notes.`,
                 `<a class="btn" href="${backHref}"><span class="ms">arrow_back</span>Back to ${esc(sc ? (parentLbl.short || 'unit') : subject.name)}</a>
                 <a class="btn btn-primary" href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer"><span class="ms">send</span>Telegram group</a>`, 'margin-top:12px')}
         </div>`);

@@ -2931,7 +2931,7 @@
                         {
                             "id": "chap-geo-soil",
                             "name": "Ch 2: Soil Resources",
-                            "description": "10-Year MCQ Suite (135+ Hits), 46 Theory Questions (180+ Variations) & 3 Full Class Notes",
+                            "description": "10-Year MCQ Suite (135+ Hits), 46 Theory Questions (180+ Variations) & 6 Class Notes from Sameer Sir and Kunal Sir",
                             "featured": true,
                             "items": [
                                 {
@@ -2957,37 +2957,75 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=soil&sec=long",
                                     "badge": "DPP 3 • 31 questions • 3 Marks"
+                                }
+                            ],
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-soil-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-soil-01",
+                                            "title": "Soil Resources 01 Class Notes",
+                                            "subtitle": "Pedogenesis, Alluvial soil characteristics, distribution & crops",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Soil_Resources_01_Class_Notes.pdf",
+                                            "size": "4.4 MB"
+                                        },
+                                        {
+                                            "id": "geo-soil-02",
+                                            "title": "Soil Resources 02 Class Notes",
+                                            "subtitle": "Black (Regur) soil & Red soil composition, properties & regions",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Soil_Resources_02_Class_Notes.pdf",
+                                            "size": "5.3 MB"
+                                        },
+                                        {
+                                            "id": "geo-soil-03",
+                                            "title": "Soil Resources 03 Class Notes",
+                                            "subtitle": "Laterite soil, soil erosion causes, sheet/gully erosion & conservation",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Soil_Resources_03_Class_Notes.pdf",
+                                            "size": "6.1 MB"
+                                        }
+                                    ]
                                 },
                                 {
-                                    "id": "geo-soil-01",
-                                    "title": "Soil Resources 01 Class Notes",
-                                    "subtitle": "Pedogenesis, Alluvial soil characteristics, distribution & crops",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Soil_Resources_01_Class_Notes.pdf",
-                                    "size": "4.4 MB"
-                                },
-                                {
-                                    "id": "geo-soil-02",
-                                    "title": "Soil Resources 02 Class Notes",
-                                    "subtitle": "Black (Regur) soil & Red soil composition, properties & regions",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Soil_Resources_02_Class_Notes.pdf",
-                                    "size": "5.3 MB"
-                                },
-                                {
-                                    "id": "geo-soil-03",
-                                    "title": "Soil Resources 03 Class Notes",
-                                    "subtitle": "Laterite soil, soil erosion causes, sheet/gully erosion & conservation",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Soil_Resources_03_Class_Notes.pdf",
-                                    "size": "6.1 MB"
+                                    "id": "geo-soil-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-soil-kunal-01",
+                                            "title": "Soil Resources 01 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Soil_Resources_Kunal_Sir_01_Class_Notes.pdf",
+                                            "size": "3.3 MB"
+                                        },
+                                        {
+                                            "id": "geo-soil-kunal-02",
+                                            "title": "Soil Resources 02 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Soil_Resources_Kunal_Sir_02_Class_Notes.pdf",
+                                            "size": "4.1 MB"
+                                        },
+                                        {
+                                            "id": "geo-soil-kunal-03",
+                                            "title": "Soil Resources 03 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Soil_Resources_Kunal_Sir_03_Class_Notes.pdf",
+                                            "size": "4.2 MB"
+                                        }
+                                    ]
                                 }
                             ]
                         },
                         {
                             "id": "chap-geo-vegetation",
                             "name": "Ch 3: Natural Vegetation",
-                            "description": "10-Year MCQ Suite (140+ Hits), 46 Theory Questions (185+ Variations) & 3 Full Class Notes",
+                            "description": "10-Year MCQ Suite (140+ Hits), 46 Theory Questions (185+ Variations) & 7 Class Notes from Sameer Sir and Kunal Sir",
                             "featured": true,
                             "items": [
                                 {
@@ -3013,37 +3051,82 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=vegetation&sec=long",
                                     "badge": "DPP 3 • 28 questions • 3 Marks"
+                                }
+                            ],
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-vegetation-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-veg-01",
+                                            "title": "Natural Vegetation 01 Class Notes",
+                                            "subtitle": "Tropical Evergreen (Rain) Forests & Tropical Deciduous (Monsoon) Forests",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Natural_Vegetation_01_Class_Notes.pdf",
+                                            "size": "6.2 MB"
+                                        },
+                                        {
+                                            "id": "geo-veg-02",
+                                            "title": "Natural Vegetation 02 Class Notes",
+                                            "subtitle": "Tropical Desert / Thorn Forests & Littoral / Tidal (Mangrove) Forests",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Natural_Vegetation_02_Class_Notes.pdf",
+                                            "size": "7.1 MB"
+                                        },
+                                        {
+                                            "id": "geo-veg-03",
+                                            "title": "Natural Vegetation 03 Class Notes",
+                                            "subtitle": "Montane (Mountain) Forests, forest conservation methods & social forestry",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Natural_Vegetation_03_Class_Notes.pdf",
+                                            "size": "8.7 MB"
+                                        }
+                                    ]
                                 },
                                 {
-                                    "id": "geo-veg-01",
-                                    "title": "Natural Vegetation 01 Class Notes",
-                                    "subtitle": "Tropical Evergreen (Rain) Forests & Tropical Deciduous (Monsoon) Forests",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Natural_Vegetation_01_Class_Notes.pdf",
-                                    "size": "6.2 MB"
-                                },
-                                {
-                                    "id": "geo-veg-02",
-                                    "title": "Natural Vegetation 02 Class Notes",
-                                    "subtitle": "Tropical Desert / Thorn Forests & Littoral / Tidal (Mangrove) Forests",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Natural_Vegetation_02_Class_Notes.pdf",
-                                    "size": "7.1 MB"
-                                },
-                                {
-                                    "id": "geo-veg-03",
-                                    "title": "Natural Vegetation 03 Class Notes",
-                                    "subtitle": "Montane (Mountain) Forests, forest conservation methods & social forestry",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Natural_Vegetation_03_Class_Notes.pdf",
-                                    "size": "8.7 MB"
+                                    "id": "geo-vegetation-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-vegetation-kunal-01",
+                                            "title": "Natural Vegetation 01 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Natural_Vegetation_Kunal_Sir_01_Class_Notes.pdf",
+                                            "size": "3.4 MB"
+                                        },
+                                        {
+                                            "id": "geo-vegetation-kunal-02",
+                                            "title": "Natural Vegetation 02 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Natural_Vegetation_Kunal_Sir_02_Class_Notes.pdf",
+                                            "size": "3.2 MB"
+                                        },
+                                        {
+                                            "id": "geo-vegetation-kunal-03",
+                                            "title": "Natural Vegetation 03 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Natural_Vegetation_Kunal_Sir_03_Class_Notes.pdf",
+                                            "size": "3.6 MB"
+                                        },
+                                        {
+                                            "id": "geo-vegetation-kunal-04",
+                                            "title": "Natural Vegetation 04 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Natural_Vegetation_Kunal_Sir_04_Class_Notes.pdf",
+                                            "size": "3.8 MB"
+                                        }
+                                    ]
                                 }
                             ]
                         },
                         {
                             "id": "chap-geo-water",
                             "name": "Ch 4: Water Resources",
-                            "description": "10-Year MCQ Suite (140+ Hits), 48 Theory Questions (190+ Variations) & 2 Full Class Notes",
+                            "description": "10-Year MCQ Suite (140+ Hits), 48 Theory Questions (190+ Variations) & 5 Class Notes from Sameer Sir and Kunal Sir",
                             "featured": true,
                             "items": [
                                 {
@@ -3069,22 +3152,60 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=water&sec=long",
                                     "badge": "DPP 3 • 29 questions • 3 Marks"
+                                }
+                            ],
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-water-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-water-01",
+                                            "title": "Water Resources 01 Class Notes",
+                                            "subtitle": "Need for irrigation, traditional methods (wells & inundation canals)",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Water_Resources_01_Class_Notes.pdf",
+                                            "size": "5.2 MB"
+                                        },
+                                        {
+                                            "id": "geo-water-02",
+                                            "title": "Water Resources 02 Class Notes",
+                                            "subtitle": "Modern irrigation (tube wells, drip & sprinkler) & Rainwater Harvesting",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Water_Resources_02_Class_Notes.pdf",
+                                            "size": "8.3 MB"
+                                        }
+                                    ]
                                 },
                                 {
-                                    "id": "geo-water-01",
-                                    "title": "Water Resources 01 Class Notes",
-                                    "subtitle": "Need for irrigation, traditional methods (wells & inundation canals)",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Water_Resources_01_Class_Notes.pdf",
-                                    "size": "5.2 MB"
-                                },
-                                {
-                                    "id": "geo-water-02",
-                                    "title": "Water Resources 02 Class Notes",
-                                    "subtitle": "Modern irrigation (tube wells, drip & sprinkler) & Rainwater Harvesting",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Water_Resources_02_Class_Notes.pdf",
-                                    "size": "8.3 MB"
+                                    "id": "geo-water-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-water-kunal-01",
+                                            "title": "Water Resources 01 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Water_Resources_Kunal_Sir_01_Class_Notes.pdf",
+                                            "size": "2.8 MB"
+                                        },
+                                        {
+                                            "id": "geo-water-kunal-02",
+                                            "title": "Water Resources 02 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Water_Resources_Kunal_Sir_02_Class_Notes.pdf",
+                                            "size": "3.7 MB"
+                                        },
+                                        {
+                                            "id": "geo-water-kunal-03",
+                                            "title": "Water Resources 03 Class Notes",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Water_Resources_Kunal_Sir_03_Class_Notes.pdf",
+                                            "size": "4.5 MB"
+                                        }
+                                    ]
                                 }
                             ]
                         },
@@ -3116,25 +3237,41 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=mineral&sec=long",
                                     "badge": "DPP 3 • 15 questions • 3 Marks"
-                                },
-                                {
-                                    "id": "geo-min-01",
-                                    "title": "Mineral Resources 01 Class Notes",
-                                    "subtitle": "Iron Ore varieties (Haematite, Magnetite) & Manganese distribution",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Mineral_Resources_01_Class_Notes.pdf",
-                                    "size": "4.4 MB"
-                                },
-                                {
-                                    "id": "geo-min-02",
-                                    "title": "Mineral Resources 02 Class Notes",
-                                    "subtitle": "Copper & Bauxite (Aluminium ore) uses, mining centers & states",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Mineral_Resources_02_Class_Notes.pdf",
-                                    "size": "2.3 MB"
                                 }
                             ],
-                            "featured": true
+                            "featured": true,
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-mineral-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-min-01",
+                                            "title": "Mineral Resources 01 Class Notes",
+                                            "subtitle": "Iron Ore varieties (Haematite, Magnetite) & Manganese distribution",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Mineral_Resources_01_Class_Notes.pdf",
+                                            "size": "4.4 MB"
+                                        },
+                                        {
+                                            "id": "geo-min-02",
+                                            "title": "Mineral Resources 02 Class Notes",
+                                            "subtitle": "Copper & Bauxite (Aluminium ore) uses, mining centers & states",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Mineral_Resources_02_Class_Notes.pdf",
+                                            "size": "2.3 MB"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "geo-mineral-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": []
+                                }
+                            ]
                         },
                         {
                             "id": "chap-geo-energy",
@@ -3164,25 +3301,41 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=energy&sec=long",
                                     "badge": "DPP 3 • 28 questions • 3 Marks"
-                                },
-                                {
-                                    "id": "geo-energy-01",
-                                    "title": "Conventional Sources Of Energy 01 Class Notes",
-                                    "subtitle": "Coal varieties (Anthracite, Bituminous, Lignite, Peat) & Gondwana/Tertiary fields",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Conventional_Sources_Of_Energy_01_Class_Notes.pdf",
-                                    "size": "6.8 MB"
-                                },
-                                {
-                                    "id": "geo-energy-02",
-                                    "title": "Conventional Sources Of Energy 02 Class Notes",
-                                    "subtitle": "Petroleum (Mumbai High, Digboi, Ankleshwar) & Natural Gas pipelines",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Conventional_Sources_Of_Energy_02_Class_Notes.pdf",
-                                    "size": "5.5 MB"
                                 }
                             ],
-                            "featured": true
+                            "featured": true,
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-energy-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-energy-01",
+                                            "title": "Conventional Sources Of Energy 01 Class Notes",
+                                            "subtitle": "Coal varieties (Anthracite, Bituminous, Lignite, Peat) & Gondwana/Tertiary fields",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Conventional_Sources_Of_Energy_01_Class_Notes.pdf",
+                                            "size": "6.8 MB"
+                                        },
+                                        {
+                                            "id": "geo-energy-02",
+                                            "title": "Conventional Sources Of Energy 02 Class Notes",
+                                            "subtitle": "Petroleum (Mumbai High, Digboi, Ankleshwar) & Natural Gas pipelines",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Conventional_Sources_Of_Energy_02_Class_Notes.pdf",
+                                            "size": "5.5 MB"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "geo-energy-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": []
+                                }
+                            ]
                         },
                         {
                             "id": "chap-geo-agriculture",
@@ -3213,6 +3366,21 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=agriculture&sec=long",
                                     "badge": "DPP 3 • 33 questions • 3 Marks"
+                                }
+                            ],
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-agriculture-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": []
+                                },
+                                {
+                                    "id": "geo-agriculture-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": []
                                 }
                             ]
                         },
@@ -3246,6 +3414,21 @@
                                     "file": "geography/dpp/index.html?ch=manufacturing&sec=long",
                                     "badge": "DPP 3 • 41 questions • 3 Marks"
                                 }
+                            ],
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-manufacturing-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": []
+                                },
+                                {
+                                    "id": "geo-manufacturing-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": []
+                                }
                             ]
                         },
                         {
@@ -3277,14 +3460,30 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=transport&sec=long",
                                     "badge": "DPP 3 • 32 questions • 3 Marks"
+                                }
+                            ],
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-transport-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": []
                                 },
                                 {
-                                    "id": "geo-transport-01",
-                                    "title": "Transport 01 Class Notes",
-                                    "subtitle": "Roadways, Railways, Airways, Waterways (NW 1–5, 12 Major Ports) & Merits/Demerits",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Transport_01_Class_Notes.pdf",
-                                    "size": "5.3 MB"
+                                    "id": "geo-transport-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-transport-01",
+                                            "title": "Transport 01 Class Notes",
+                                            "subtitle": "Roadways, Railways, Airways, Waterways (NW 1–5, 12 Major Ports) & Merits/Demerits",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Transport_01_Class_Notes.pdf",
+                                            "size": "5.3 MB"
+                                        }
+                                    ]
                                 }
                             ]
                         },
@@ -3317,14 +3516,30 @@
                                     "type": "interactive",
                                     "file": "geography/dpp/index.html?ch=waste&sec=long",
                                     "badge": "DPP 3 • 34 questions • 3 Marks"
+                                }
+                            ],
+                            "subchapterHeading": "Choose a teacher for class notes",
+                            "subchapters": [
+                                {
+                                    "id": "geo-waste-sameer",
+                                    "name": "Sameer Sir",
+                                    "icon": "school",
+                                    "items": []
                                 },
                                 {
-                                    "id": "geo-waste-01",
-                                    "title": "Waste Management 01 Class Notes",
-                                    "subtitle": "Impact of Waste Accumulation, Types of Waste, Eutrophication, Biomagnification & Health Hazards",
-                                    "type": "pdf",
-                                    "file": "geography/notes/Waste_Management_01_Class_Notes.pdf",
-                                    "size": "4.7 MB"
+                                    "id": "geo-waste-kunal",
+                                    "name": "Kunal Sir",
+                                    "icon": "school",
+                                    "items": [
+                                        {
+                                            "id": "geo-waste-01",
+                                            "title": "Waste Management 01 Class Notes",
+                                            "subtitle": "Impact of Waste Accumulation, Types of Waste, Eutrophication, Biomagnification & Health Hazards",
+                                            "type": "pdf",
+                                            "file": "geography/notes/Waste_Management_01_Class_Notes.pdf",
+                                            "size": "4.7 MB"
+                                        }
+                                    ]
                                 }
                             ]
                         }
