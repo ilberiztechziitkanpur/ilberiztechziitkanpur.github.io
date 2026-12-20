@@ -3478,10 +3478,10 @@ window.COURSE_DATA = {
                                         {
                                             "id": "geo-transport-01",
                                             "title": "Transport 01 Class Notes",
-                                            "subtitle": "Roadways, Railways, Airways, Waterways (NW 1–5, 12 Major Ports) & Merits/Demerits",
+                                            "subtitle": "Kunal Sir · Victory 2027",
                                             "type": "pdf",
-                                            "file": "geography/notes/Transport_01_Class_Notes.pdf",
-                                            "size": "5.3 MB"
+                                            "file": "geography/notes/Transport_Kunal_Sir_01_Class_Notes.pdf",
+                                            "size": "10.8 MB"
                                         }
                                     ]
                                 }

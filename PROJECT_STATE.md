@@ -52,7 +52,7 @@ ILBERIZ TECHZ IIT KANPUR/
 │   │   ├── Water_Resources_01_Class_Notes.pdf ... Water_Resources_02_Class_Notes.pdf (2 files)
 │   │   ├── Mineral_Resources_01_Class_Notes.pdf ... Mineral_Resources_02_Class_Notes.pdf (2 files)
 │   │   ├── Conventional_Sources_Of_Energy_01_Class_Notes.pdf ... 02 (2 files)
-│   │   ├── Transport_01_Class_Notes.pdf (1 file)
+│   │   ├── Transport_Kunal_Sir_01_Class_Notes.pdf (1 file, Kunal Sir)
 │   │   └── Waste_Management_01_Class_Notes.pdf (1 file)
 │   ├── mcq/                         # 100 Most Expected High-Yield MCQ DPP & DNA Engine
 │   │   └── index.html               # Main interactive MCQ web app (hardware accelerated)
@@ -307,7 +307,7 @@ ILBERIZ TECHZ IIT KANPUR/
   - `Conventional_Sources_Of_Energy_01_Class_Notes.pdf` (6.8 MB) — Coal fields & classification
   - `Conventional_Sources_Of_Energy_02_Class_Notes.pdf` (5.5 MB) — Petroleum & Natural Gas
 - **Transport (1 Note)**:
-  - `Transport_01_Class_Notes.pdf` (5.3 MB) — Roadways (density, NHAI, Golden Quadrilateral, North-South & East-West Corridors, Expressways, BRO & Atal Tunnel Rohtang), Railways (1853 Mumbai-Thane, Broad/Metre/Narrow gauges, Konkan Railway), Airways (AAI, PHHL), Waterways (Inland NW 1–5, 12 Major Sea Ports), and comparative Merits & Demerits.
+  - `Transport_Kunal_Sir_01_Class_Notes.pdf` (10.8 MB, 62 slides) — Kunal Sir, Victory 2027, Transport Lecture 01.
 - **Waste Management (1 Note)**:
   - `Waste_Management_01_Class_Notes.pdf` (4.7 MB) — Definition of waste (Environment Protection Act 1990), comprehensive classification (MSW, Industrial, Biomedical, E-waste, Hazardous, Radioactive), impact of accumulation (spoilage of landscape, air/water/soil pollution), Eutrophication (algal blooms, dissolved oxygen loss), disease vectors (houseflies, tsetse, sandflies, mosquitoes), Biomagnification (DDT food chain concentration 0.04 to 13.8 ppm), hazardous toxins (Lead, Asbestos, Mercury Minamata disease, Arsenic), effects on terrestrial and aquatic life, and urgent need for waste management.
 
@@ -2260,3 +2260,4 @@ When the user provides a new `gemini-code-*.html` file or notes PDF in any futur
 - v18.13 (16 Dec 2026): Ingested `Organic Chemistry 02` through `09` Class Notes (8 PDFs, 21.2 MB total, 199 slides) -> `chemistry/notes/Organic_Chemistry_0{2..9}_Class_Notes.pdf` and removed raw files from `C:\Users\ASUS\Downloads\`. Added items `chem-organic-notes-02` through `chem-organic-notes-09` under `chap-chem-12` in `data.json` and `data.js` (now 470 items, 136 PDFs total, 9 Organic Chemistry PDFs). Bumped cache/SW version to `18.13` across `index.html`, `script.js`, and `sw.js`.
 - v18.15 (19 Dec 2026) — Geography → Climate offers a choice of Sameer Sir or Kunal Sir with five PDFs per teacher. Both catalogues use the existing subchapter routes and preserve the original note IDs.
 - v18.16 (20 Dec 2026) — Added Kunal Sir’s Soil Resources (3), Natural Vegetation (4), and Water Resources (3) notes. All numbered Geography chapters now offer both teacher pages and show Coming soon when a teacher has no notes uploaded for the chapter.
+- v18.17 (20 Dec 2026) — Replaced Kunal Sir’s Transport notes with Victory 2027 Lecture 01. The updated PDF uses a new URL so cached copies of the older file do not appear in the reader.
