@@ -1291,6 +1291,24 @@ window.COURSE_DATA = {
                                             "type": "interactive",
                                             "file": "physics/dpp/index.html?ch=calorimetry&sec=numerical",
                                             "badge": "DPP 4 • 28 numericals • 2–4 Marks"
+                                        },
+                                        {
+                                            "id": "phy-calorimetry-notes-01",
+                                            "title": "Calorimetry 01 Class Notes",
+                                            "subtitle": "Concept of Heat & Temperature, Calorie & Absolute Zero, Heat Capacity vs Specific Heat Capacity, Calorimeter, Principle of Method of Mixtures (Heat Lost = Heat Gained), High Specific Heat Capacity of Water Consequences & Numericals (Lecture 01 / Shailendra Sir / 42 Slides)",
+                                            "type": "pdf",
+                                            "file": "physics/notes/Heat_01_Class_Notes.pdf",
+                                            "size": "2.8 MB",
+                                            "badge": "PDF • 2.8 MB • Class Notes"
+                                        },
+                                        {
+                                            "id": "phy-calorimetry-notes-02",
+                                            "title": "Calorimetry 02 Class Notes",
+                                            "subtitle": "Change of Phase (Melting, Freezing, Boiling, Condensation), Heating Curves of Ice & Water, Effect of Pressure & Impurities, Specific Latent Heat of Fusion of Ice (L = 336 J/g), Kinetic Model, Natural Consequences & Calorimetry Numericals (Lecture 02 / Shailendra Sir / 44 Slides)",
+                                            "type": "pdf",
+                                            "file": "physics/notes/Heat_02_Class_Notes.pdf",
+                                            "size": "5.1 MB",
+                                            "badge": "PDF • 5.1 MB • Class Notes"
                                         }
                                     ],
                                     "featured": true
@@ -1341,6 +1359,42 @@ window.COURSE_DATA = {
                                             "type": "interactive",
                                             "file": "physics/dpp/index.html?ch=radioactivity&sec=numerical",
                                             "badge": "DPP 4 • 3 numericals • 2–4 Marks"
+                                        },
+                                        {
+                                            "id": "phy-radioactivity-notes-01",
+                                            "title": "Radioactivity 01 Class Notes",
+                                            "subtitle": "Structure of Atom & Nucleus, Atomic Model (Z, A, Chemical vs Nuclear Change), Isotopes (Stable & Radioisotopes), Isobars & Mirror Isobars, Isotones, Discovery of Radioactivity & Nuclear Phenomenon (Lecture 01 / Shailendra Sir / 35 Slides)",
+                                            "type": "pdf",
+                                            "file": "physics/notes/Radioactivity_01_Class_Notes.pdf",
+                                            "size": "3.5 MB",
+                                            "badge": "PDF • 3.5 MB • Class Notes"
+                                        },
+                                        {
+                                            "id": "phy-radioactivity-notes-02",
+                                            "title": "Radioactivity 02 Class Notes",
+                                            "subtitle": "Properties of Alpha (α), Beta (β) & Gamma (γ) Radiations — Complete 11-Point Comparison (Nature, Speed, Mass, Charge, Ionising & Penetrating Power, Stopping Substance), γ vs X-Rays, β vs Cathode Rays & Board MCQs (Lecture 02 / Shailendra Sir / 23 Slides)",
+                                            "type": "pdf",
+                                            "file": "physics/notes/Radioactivity_02_Class_Notes.pdf",
+                                            "size": "2.7 MB",
+                                            "badge": "PDF • 2.7 MB • Class Notes"
+                                        },
+                                        {
+                                            "id": "phy-radioactivity-notes-03",
+                                            "title": "Radioactivity 03 Class Notes",
+                                            "subtitle": "Changes Within the Nucleus in α, β (with Antineutrino) & γ Emission, Decay Chain Numericals, Uses of Radioisotopes (Medical, Scientific, Industrial), Harmful Effects, Background Radiation & Safety Precautions (Lecture 03 / Shailendra Sir / 39 Slides)",
+                                            "type": "pdf",
+                                            "file": "physics/notes/Radioactivity_03_Class_Notes.pdf",
+                                            "size": "4.7 MB",
+                                            "badge": "PDF • 4.7 MB • Class Notes"
+                                        },
+                                        {
+                                            "id": "phy-radioactivity-notes-04",
+                                            "title": "Radioactivity 04 Class Notes",
+                                            "subtitle": "Nuclear Energy & Mass-Energy Equivalence (E = Δmc², 1 a.m.u. = 931 MeV), Nuclear Fission (U-235, Chain Reactions), Decay vs Fission, Nuclear Fusion (Deuterium, Sun & Stars), Fission vs Fusion Comparison & Numericals (Lecture 04 / Shailendra Sir / 35 Slides)",
+                                            "type": "pdf",
+                                            "file": "physics/notes/Radioactivity_04_Class_Notes.pdf",
+                                            "size": "3.4 MB",
+                                            "badge": "PDF • 3.4 MB • Class Notes"
                                         }
                                     ],
                                     "featured": true

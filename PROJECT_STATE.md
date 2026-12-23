@@ -159,7 +159,13 @@ ILBERIZ TECHZ IIT KANPUR/
 │   │   ├── Sound_01_Class_Notes.pdf (2.8 MB) — Ch 7: Reflection of Sound, Echoes, Echo Conditions (d ≥ 17 m) & Speed of Sound (30 slides)
 │   │   ├── Sound_02_Class_Notes.pdf (2.9 MB) — Ch 7: SONAR, RADAR, Bats/Dolphins Echolocation & Board Numericals (31 slides)
 │   │   ├── Sound_03_Class_Notes.pdf (4.2 MB) — Ch 7: Free, Damped & Forced Vibrations, Resonance Phenomena (36 slides)
-│   │   └── Sound_04_Class_Notes.pdf (4.5 MB) — Ch 7: Loudness, Pitch, Timbre (Quality) & Musical Sound vs Noise (40 slides)
+│   │   ├── Sound_04_Class_Notes.pdf (4.5 MB) — Ch 7: Loudness, Pitch, Timbre (Quality) & Musical Sound vs Noise (40 slides)
+│   │   ├── Heat_01_Class_Notes.pdf (2.8 MB) — Ch 11: Calorimetry — Heat, Temperature, Heat Capacity vs Specific Heat Capacity, Method of Mixtures & Water Consequences (42 slides)
+│   │   ├── Heat_02_Class_Notes.pdf (5.1 MB) — Ch 11: Calorimetry — Change of Phase, Heating Curves, Specific Latent Heat of Fusion of Ice (L = 336 J/g) & Numericals (44 slides)
+│   │   ├── Radioactivity_01_Class_Notes.pdf (3.5 MB) — Ch 12: Radioactivity — Atom & Nucleus Structure, Atomic Model, Isotopes, Isobars, Isotones & Discovery of Radioactivity (35 slides)
+│   │   ├── Radioactivity_02_Class_Notes.pdf (2.7 MB) — Ch 12: Radioactivity — Properties of α, β & γ Radiations (11-Point Comparison), γ vs X-Rays, β vs Cathode Rays & MCQs (23 slides)
+│   │   ├── Radioactivity_03_Class_Notes.pdf (4.7 MB) — Ch 12: Radioactivity — α, β & γ Decay Equations, Decay Chains, Uses of Radioisotopes, Background Radiation & Safety Precautions (39 slides)
+│   │   └── Radioactivity_04_Class_Notes.pdf (3.4 MB) — Ch 12: Radioactivity — Mass-Energy Equivalence (E = Δmc²), Nuclear Fission, Nuclear Fusion & Fission vs Fusion Comparison (35 slides)
 │   ├── unit1-numerical/             # Unit 1: Numericals Mastery Engine v2.0
 │   │   └── index.html               # 20 Verbatim Board Numericals, Step-by-Step, Formula Boxes, Live Timer
 │   ├── unit1-theory/                # Unit 1: Theory, Concepts & Derivations Vault
@@ -2261,3 +2267,4 @@ When the user provides a new `gemini-code-*.html` file or notes PDF in any futur
 - v18.15 (19 Dec 2026) — Geography → Climate offers a choice of Sameer Sir or Kunal Sir with five PDFs per teacher. Both catalogues use the existing subchapter routes and preserve the original note IDs.
 - v18.16 (20 Dec 2026) — Added Kunal Sir’s Soil Resources (3), Natural Vegetation (4), and Water Resources (3) notes. All numbered Geography chapters now offer both teacher pages and show Coming soon when a teacher has no notes uploaded for the chapter.
 - v18.17 (20 Dec 2026) — Replaced Kunal Sir’s Transport notes with Victory 2027 Lecture 01. The updated PDF uses a new URL so cached copies of the older file do not appear in the reader.
+- v18.18 (23 Dec 2026) — Added Physics Shailendra Sir (Victory 2027) class notes: Ch 11 Calorimetry (`Heat_01_Class_Notes.pdf`, 2.8 MB / 42 slides; `Heat_02_Class_Notes.pdf`, 5.1 MB / 44 slides) under Unit 5: Heat (`chap-phy-11`) and Ch 12 Radioactivity (`Radioactivity_01_Class_Notes.pdf`, 3.5 MB / 35 slides; `Radioactivity_02_Class_Notes.pdf`, 2.7 MB / 23 slides; `Radioactivity_03_Class_Notes.pdf`, 4.7 MB / 39 slides; `Radioactivity_04_Class_Notes.pdf`, 3.4 MB / 35 slides) under Unit 6: Modern Physics (`chap-phy-12`). Catalogue totals: 491 items, 157 PDFs (80 Physics items, 33 Physics PDFs). Verified SHA-256 and recycled raw Downloads PDFs. Bumped cache/SW version to `18.18` across `index.html`, `script.js`, and `sw.js`.
