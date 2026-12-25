@@ -1716,6 +1716,14 @@ window.COURSE_DATA = {
                                             "type": "pdf",
                                             "file": "chemistry/notes/Ammonia_Sunil_Sir_02_Class_Notes.pdf",
                                             "size": "3.5 MB"
+                                        },
+                                        {
+                                            "id": "chem-nh3-notes-03",
+                                            "title": "Ammonia 03 Class Notes",
+                                            "subtitle": "Sunil Sir · Victory 2027 — Haber's Process, Preparation of Aqueous Ammonia, Chemical Properties & Uses of NH3(g) & Aq. NH3 (33 slides)",
+                                            "type": "pdf",
+                                            "file": "chemistry/notes/Ammonia_Sunil_Sir_03_Class_Notes.pdf",
+                                            "size": "3.2 MB"
                                         }
                                     ],
                                     "featured": true
