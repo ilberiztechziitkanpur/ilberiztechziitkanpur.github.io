@@ -1672,10 +1672,10 @@ window.COURSE_DATA = {
                                         {
                                             "id": "chem-hcl-notes-01",
                                             "title": "Hydrogen Chloride 01 Class Notes",
-                                            "subtitle": "Study of Compounds: Laboratory Preparation of Hydrogen Chloride Gas & Hydrochloric Acid, Fountain Experiment, Physical & Chemical Properties",
+                                            "subtitle": "Sunil Sir · Victory 2027 — Physical Properties & Fountain Experiment, Lab Prep of HCl(g) & HCl(aq), Inverted Funnel Arrangement (35 slides)",
                                             "type": "pdf",
-                                            "file": "chemistry/notes/Hydrogen_Chloride_01_Class_Notes.pdf",
-                                            "size": "4.4 MB"
+                                            "file": "chemistry/notes/Hydrogen_Chloride_Sunil_Sir_01_Class_Notes.pdf",
+                                            "size": "3.5 MB"
                                         }
                                     ],
                                     "featured": true
@@ -1708,22 +1708,6 @@ window.COURSE_DATA = {
                                             "type": "interactive",
                                             "file": "chemistry/dpp/index.html?ch=ammonia&sec=secb",
                                             "badge": "DPP 3 • 49 questions • 2–4 Marks"
-                                        },
-                                        {
-                                            "id": "chem-nh3-notes-02",
-                                            "title": "Ammonia 02 Class Notes",
-                                            "subtitle": "Study of Compounds: HCl Funnel Arrangement Recap, Ammonia (NH3) Molecular Structure, Forms & Laboratory Preparation from NH4Cl and Ca(OH)2",
-                                            "type": "pdf",
-                                            "file": "chemistry/notes/Ammonia_02_Class_Notes.pdf",
-                                            "size": "5.7 MB"
-                                        },
-                                        {
-                                            "id": "chem-nh3-notes-03",
-                                            "title": "Ammonia 03 Class Notes",
-                                            "subtitle": "Study of Compounds: Haber's Process, Physical & Chemical Properties of Ammonia, Fountain Experiment, Tests for Ammonia Gas & Board MCQs",
-                                            "type": "pdf",
-                                            "file": "chemistry/notes/Ammonia_03_Class_Notes.pdf",
-                                            "size": "5.0 MB"
                                         }
                                     ],
                                     "featured": true
@@ -1756,14 +1740,6 @@ window.COURSE_DATA = {
                                             "type": "interactive",
                                             "file": "chemistry/dpp/index.html?ch=nitric&sec=secb",
                                             "badge": "DPP 3 • 37 questions • 2–4 Marks"
-                                        },
-                                        {
-                                            "id": "chem-hno3-notes-04",
-                                            "title": "Nitric Acid 04 Class Notes",
-                                            "subtitle": "Study of Compounds: Laboratory Preparation from KNO3/NaNO3, Ostwald's Process, Oxidising Properties, Action on Metals & Non-Metals, Brown Ring Test",
-                                            "type": "pdf",
-                                            "file": "chemistry/notes/Nitric_Acid_04_Class_Notes.pdf",
-                                            "size": "5.7 MB"
                                         }
                                     ],
                                     "featured": true
@@ -1796,14 +1772,6 @@ window.COURSE_DATA = {
                                             "type": "interactive",
                                             "file": "chemistry/dpp/index.html?ch=sulphuric&sec=secb",
                                             "badge": "DPP 3 • 42 questions • 2–4 Marks"
-                                        },
-                                        {
-                                            "id": "chem-h2so4-notes-05",
-                                            "title": "Sulphuric Acid 05 Class Notes",
-                                            "subtitle": "Study of Compounds: Industrial Manufacture by Contact Process, Physical Properties, Acidic & Non-Volatile Displacements, Oxidising & Dehydrating Actions",
-                                            "type": "pdf",
-                                            "file": "chemistry/notes/Sulphuric_Acid_05_Class_Notes.pdf",
-                                            "size": "5.0 MB"
                                         }
                                     ],
                                     "featured": true
