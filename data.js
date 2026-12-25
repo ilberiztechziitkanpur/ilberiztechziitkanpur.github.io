@@ -1708,6 +1708,14 @@ window.COURSE_DATA = {
                                             "type": "interactive",
                                             "file": "chemistry/dpp/index.html?ch=ammonia&sec=secb",
                                             "badge": "DPP 3 • 49 questions • 2–4 Marks"
+                                        },
+                                        {
+                                            "id": "chem-nh3-notes-02",
+                                            "title": "Ammonia 02 Class Notes",
+                                            "subtitle": "Sunil Sir · Victory 2027 — Chemical Properties of HCl(aq), Physical Properties & Fountain Experiment of NH3(g), Lab Prep from NH4Cl + Ca(OH)2 & Metal Nitrides (43 slides)",
+                                            "type": "pdf",
+                                            "file": "chemistry/notes/Ammonia_Sunil_Sir_02_Class_Notes.pdf",
+                                            "size": "3.5 MB"
                                         }
                                     ],
                                     "featured": true
