@@ -4072,7 +4072,7 @@ window.COURSE_DATA = {
                         {
                             "id": "chap-his-11",
                             "name": "Ch 11: Rise of Dictatorships (Fascism & Nazism)",
-                            "description": "Rise of Fascism in Italy (Mussolini), Nazism in Germany (Hitler), Causes, Ideologies & 2 Full Class Notes",
+                            "description": "Rise of Fascism in Italy (Mussolini), Nazism in Germany (Hitler), Causes, Ideologies & One Shot Class Notes",
                             "featured": true,
                             "items": [
                                 {
@@ -4101,19 +4101,11 @@ window.COURSE_DATA = {
                                 },
                                 {
                                     "id": "his-dictatorships-notes-01",
-                                    "title": "Rise of Dictatorships 01 Class Notes",
-                                    "subtitle": "Fascism in Italy: Causes for Rise, Economic Instability, Fear of Communism, Aims and Principles of Fascism & Benito Mussolini",
+                                    "title": "Rise of Dictatorships — One Shot Class Notes",
+                                    "subtitle": "Kunal Sir · Victory 2027 — Fascism in Italy (Mussolini, March on Rome), Nazism in Germany (Hitler, Weimar Instability), Similarities & PYQs (40 slides)",
                                     "type": "pdf",
-                                    "file": "history/notes/Rise_of_Dictatorship_01_Class_Notes.pdf",
-                                    "size": "3.4 MB"
-                                },
-                                {
-                                    "id": "his-dictatorships-notes-02",
-                                    "title": "Rise of Dictatorships 02 Class Notes",
-                                    "subtitle": "Nazism in Germany: Rise of Adolf Hitler, Weimar Republic Crises, Nazi Propaganda & Comparison between Fascism and Nazism",
-                                    "type": "pdf",
-                                    "file": "history/notes/Rise_of_Dictatorship_02_Class_Notes.pdf",
-                                    "size": "4.7 MB"
+                                    "file": "history/notes/Rise_of_Dictatorships_Victory_2027_One_Shot_Class_Notes.pdf",
+                                    "size": "5.1 MB"
                                 }
                             ]
                         },
