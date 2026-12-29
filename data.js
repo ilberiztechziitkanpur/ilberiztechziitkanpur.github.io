@@ -4112,7 +4112,7 @@ window.COURSE_DATA = {
                         {
                             "id": "chap-his-12",
                             "name": "Ch 12: The Second World War (1939–1945)",
-                            "description": "Causes (Versailles, Appeasement, Invasion of Poland), Pearl Harbour, Hiroshima, Consequences & 2 Full Class Notes",
+                            "description": "Causes (Versailles, Appeasement, Invasion of Poland), Pearl Harbour, Hiroshima, Consequences, Cold War (NATO & Warsaw Pact) & Full Class Notes",
                             "featured": true,
                             "items": [
                                 {
@@ -4141,19 +4141,11 @@ window.COURSE_DATA = {
                                 },
                                 {
                                     "id": "his-ww2-notes-01",
-                                    "title": "The Second World War 01 Class Notes",
-                                    "subtitle": "Causes: Dissatisfaction with Treaty of Versailles, Rise of Fascism & Nazism, Policy of Appeasement, Failure of League of Nations & Invasion of Poland",
+                                    "title": "The Second World War — Complete Class Notes",
+                                    "subtitle": "Kunal Sir · Victory 2027 — Causes, Pearl Harbour, Hiroshima & Nagasaki, Consequences, UN Formation, Cold War, NATO & Warsaw Pact (41 slides)",
                                     "type": "pdf",
-                                    "file": "history/notes/The_Second_World_War_01_Class_Notes.pdf",
-                                    "size": "5.9 MB"
-                                },
-                                {
-                                    "id": "his-ww2-notes-02",
-                                    "title": "The Second World War 02 Class Notes",
-                                    "subtitle": "Consequences of World War II: Defeat of Axis Powers, Attack on Pearl Harbour, Bombing of Hiroshima & Nagasaki, Formation of UN & Cold War",
-                                    "type": "pdf",
-                                    "file": "history/notes/The_Second_World_War_02_Class_Notes.pdf",
-                                    "size": "3.8 MB"
+                                    "file": "history/notes/The_Second_World_War_Victory_2027_01_Class_Notes.pdf",
+                                    "size": "5.3 MB"
                                 }
                             ]
                         },
