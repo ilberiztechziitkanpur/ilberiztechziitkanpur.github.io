@@ -4152,7 +4152,7 @@
                         {
                             "id": "chap-his-13",
                             "name": "Ch 13: United Nations Organization",
-                            "description": "Origin, UN Charter, Purposes and Principles, Major Organs: General Assembly, Security Council, International Court of Justice",
+                            "description": "Origin, UN Charter, Purposes and Principles, Major Organs: General Assembly, Security Council, International Court of Justice & Class Notes",
                             "items": [
                                 {
                                     "id": "his-un-dpp-mcq",
@@ -4177,6 +4177,14 @@
                                     "type": "interactive",
                                     "file": "history/national-movement/index.html?ch=un&sec=long",
                                     "badge": "DPP 3 • 18 Qs • 3–4 Marks"
+                                },
+                                {
+                                    "id": "his-un-notes-01",
+                                    "title": "United Nations 01 Class Notes",
+                                    "subtitle": "Kunal Sir · Victory 2027 — Origin, Objectives, Headquarters, Languages & Principal Organs: General Assembly, Security Council (Veto) & ICJ (48 slides)",
+                                    "type": "pdf",
+                                    "file": "history/notes/United_Nations_Victory_2027_01_Class_Notes.pdf",
+                                    "size": "5.7 MB"
                                 }
                             ],
                             "featured": true
@@ -4184,7 +4192,7 @@
                         {
                             "id": "chap-his-14",
                             "name": "Ch 14: Major Agencies of the United Nations",
-                            "description": "UNICEF, WHO, UNESCO: objectives, headquarters, key functions and global welfare achievements",
+                            "description": "UNICEF, WHO, UNESCO: objectives, headquarters, key functions, UDHR & Class Notes",
                             "items": [
                                 {
                                     "id": "his-unagencies-dpp-mcq",
@@ -4209,6 +4217,14 @@
                                     "type": "interactive",
                                     "file": "history/national-movement/index.html?ch=unagencies&sec=long",
                                     "badge": "DPP 3 • 11 Qs • 3–4 Marks"
+                                },
+                                {
+                                    "id": "his-unagencies-notes-01",
+                                    "title": "Major Agencies of the UN & UDHR Class Notes",
+                                    "subtitle": "Kunal Sir · Victory 2027 — United Nations Lecture 02: UNICEF, WHO, UNESCO (Headquarters, Functions & India) and Universal Declaration of Human Rights (33 slides)",
+                                    "type": "pdf",
+                                    "file": "history/notes/Major_Agencies_of_the_UN_Victory_2027_02_Class_Notes.pdf",
+                                    "size": "3.8 MB"
                                 }
                             ],
                             "featured": true
@@ -4216,7 +4232,7 @@
                         {
                             "id": "chap-his-15",
                             "name": "Ch 15: The Non-Aligned Movement (NAM)",
-                            "description": "Definition, architects (Nehru, Tito, Nasser), Panchsheel principles, role of Jawaharlal Nehru and modern relevance",
+                            "description": "Definition, architects (Nehru, Tito, Nasser), Panchsheel principles, role of Jawaharlal Nehru & One Shot Class Notes",
                             "items": [
                                 {
                                     "id": "his-nam-dpp-mcq",
@@ -4241,6 +4257,14 @@
                                     "type": "interactive",
                                     "file": "history/national-movement/index.html?ch=nam&sec=long",
                                     "badge": "DPP 3 • 6 Qs • 3–4 Marks"
+                                },
+                                {
+                                    "id": "his-nam-notes-01",
+                                    "title": "Non-Aligned Movement — One Shot Class Notes",
+                                    "subtitle": "Kunal Sir · Victory 2027 — Meaning, Features, Panchsheel, Bandung & Belgrade Summits, Architects (Nehru, Tito, Nasser), Objectives & Nehru's Role (31 slides)",
+                                    "type": "pdf",
+                                    "file": "history/notes/Non_Aligned_Movement_Victory_2027_One_Shot_Class_Notes.pdf",
+                                    "size": "4.0 MB"
                                 }
                             ],
                             "featured": true
